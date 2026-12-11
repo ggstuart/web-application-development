@@ -134,13 +134,14 @@ export async function hashPassword(password) {
 `hashPassword` turns a password into a string that's safe to keep.
 
 A private `derive` function runs [PBKDF2][pbkdf2] from the [Web Crypto API][web crypto], with SHA-256 and 600,000 iterations, so each guess is slow for an attacker.
-`hashPassword` makes a random 16-byte salt for every password, so two users with the same password still get different hashes.
+It turns the password into bytes with a [`TextEncoder`][text encoder], and [`importKey`][import key] makes those bytes into a key that `deriveBits` can use.
+`hashPassword` makes a random 16-byte salt for every password, by filling a [`Uint8Array`][uint8array] with [`crypto.getRandomValues`][get random values], so two users with the same password still get different hashes.
 It returns the salt and the hash as hex, joined by a colon, ready for the `hashedPassword` column.
 
 `derive` and `hashPassword` are [`async`][async], because the work takes a moment, and we wait for the result with `await`.
 That idea is the same one we used when middleware had to wait for the rest of the chain.
 
-`encodeHex` comes from `@std/encoding`.
+[`encodeHex`][encode hex] comes from [`@std/encoding`][std encoding].
 Add it to **deno.json**.
 
 **deno.json**
@@ -227,7 +228,7 @@ It flashes that the user was created and redirects to the sign in page, ready fo
 Signing in is still a stub, so it doesn't check the password yet.
 But the users table now has a row for each new user, with a hashed password and never the one they typed.
 
-Open [sign up][signup] and choose a username and a password that meet the rules.
+Open [http://localhost:8000/signup][signup] and choose a username and a password that meet the rules.
 There are no seeded users yet, so **alice** with the password `alice123!` will do.
 You land on the sign in page, with the message **User 'alice' created**.
 
@@ -351,7 +352,7 @@ The app looks the same, but the users table now has **testUser1** and **testUser
 
 ## Already taken {#unique-username}
 
-Open [sign up][signup] and try to register as **testUser1**, with the password `testUser1!`.
+Open [http://localhost:8000/signup][signup] and try to register as **testUser1**, with the password `testUser1!`.
 SQLite refuses the insert, which is right, but the error reaches `withErrors` and you get a server error page with a `500`.
 
 ```plaintext {linenos=false}
@@ -618,3 +619,9 @@ Only an `async` function can use `await`.
 [web crypto]: https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto
 [signup]: http://localhost:8000/signup
 [signin]: http://localhost:8000/signin
+[text encoder]: https://developer.mozilla.org/en-US/docs/Web/API/TextEncoder
+[import key]: https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/importKey
+[uint8array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array
+[get random values]: https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues
+[encode hex]: https://jsr.io/@std/encoding/doc/hex/~/encodeHex
+[std encoding]: https://jsr.io/@std/encoding
