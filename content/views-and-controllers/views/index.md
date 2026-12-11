@@ -241,12 +241,12 @@ This isn't new.
 Refresh both [http://localhost:8000/][localhost] and [http://localhost:8000/books][books].
 **Nothing should change.**
 Both pages look exactly as they did, and the **network** panel shows the same statuses.
-That's exactly what we want, it shows our change worked.
+That's exactly what we want; it shows our change worked.
 
 ### Refactoring {#refactoring}
 
 This is an example of [*refactoring*][refactoring].
-We are not adding new functionality, we are reorganising the way the code is structured.
+We are not adding new functionality; we are reorganising the way the code is structured.
 The document now exists in one place, so a change to the layout will change every page.
 
 > A refactor should leave the behaviour exactly as it was.
@@ -255,7 +255,7 @@ The document now exists in one place, so a change to the layout will change ever
 ## Views {#views}
 
 Our request handler in **server/main.js** still contains HTML.
-Its job is to decide what to send back, it shouldn't need to know what the page says.
+Its job is to decide what to send back; it shouldn't need to know what the page says.
 So let's move each page's content into a function of its own.
 
 Add two more files to the **views** folder.
@@ -292,8 +292,8 @@ These are *views*.
 A view is just a function that returns a fragment of HTML which can be embedded into the layout.
 Each one builds the content for one page, and nothing else.
 
-> We have also wrapped each page's content in a `<section>` with its own `<header>`, which groups a heading with its introduction.
-> This is the only change you might spot in the browser, the spacing between the heading and the paragraph is a little smaller.
+> We have also wrapped each page's content in a [`<section>`][section element] with its own `<header>`, which groups a heading with its introduction.
+> This is the only change you might spot in the browser: the spacing between the heading and the paragraph is a little smaller.
 
 Now update **server/main.js** to import the views and use them.
 
@@ -527,7 +527,7 @@ As before, every ruleset has a short comment saying what it does.
 
 A couple of things are new.
 
-- `--hue` and `--highlight` are [*custom properties*][custom properties], values we set once and use with `var()`. Here, the accent colour has just one job, the underline on our links.
+- `--hue` and `--highlight` are [*custom properties*][custom properties], values we set once and use with [`var()`][var]. Here, the accent colour has just one job, the underline on our links.
 - Our icon is drawn black in light mode and white in dark mode, to suit the page. But our header is always dark, so in light mode a black icon would disappear. The [`prefers-color-scheme`][prefers-color-scheme] media query applies `filter: invert(1)` only in light mode, which turns the black icon white. See [*filter*][filter].
 
 Click [http://localhost:8000/][localhost] and then [http://localhost:8000/books][books].
@@ -538,7 +538,7 @@ They share the same header and footer, and only the content in between is differ
 
 Click the **books** link in the header.
 We get our not-found page, with a `404 Not Found` status in the **network** panel.
-That's correct, we haven't built the books page yet.
+That's correct; we haven't built the books page yet.
 Click the icon or the word **Bookshelves** to go back home.
 
 A pretty nice result.
@@ -618,3 +618,5 @@ What would **server/main.js** look like with twenty pages?
 [filter]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/filter
 [about challenge]: http-servers/missing-pages/#about-challenge
 [about]: http://localhost:8000/about
+[section element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/section
+[var]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/var
