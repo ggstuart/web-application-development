@@ -144,7 +144,7 @@ export function validateSchema(formData, schema) {
 
 `validateField` is now a private helper for `validateSchema`.
 
-Open [shelves][shelves] and try to create a shelf called **ab**.
+Open [http://localhost:8000/shelves][shelves] and try to create a shelf called **ab**.
 The message and the typed title come back, just as before.
 
 ## Validation middleware {#with-validation}
@@ -370,7 +370,7 @@ There are no users to create yet, so it still flashes that it ignored the regist
 `withValidation` puts *all* the rejected values on `ctx.data.values`, and that includes the password.
 The sign up view only ever shows the username, so the password still never comes back in the page.
 
-Try [sign up][signup] with a short password: the messages and the username come back, and the password field is empty.
+Sign up at [http://localhost:8000/signup][signup] with a short password: the messages and the username come back, and the password field is empty.
 
 ## A sign in link {#signin-link}
 
@@ -679,7 +679,7 @@ export function server(request) {
 
 `validateSignin` is made from `signinSchema`, with `signinFormController` as the fallback.
 
-Open [sign in][signin] and press **sign in** with both fields empty.
+Open [http://localhost:8000/signin][signin] and press **sign in** with both fields empty.
 Both messages appear under their fields.
 Fill in both and press it again, and the flash says **Ignored sign in for** your username.
 

@@ -11,7 +11,8 @@ A book's page will get an add button for each shelf, and each book on a shelf's 
 <!--more-->
 
 > You should have the new shelf form and flash messages from the [previous unit][previous unit].
-> Your database should hold the seeded books and the three seeded shelves, **classics**, **fantasy** and **to read**. If you have been experimenting, run `deno task db:reset` to get back to the seed data.
+> Your database should hold the seeded books and the three seeded shelves, **classics**, **fantasy** and **to read**.
+> If you have been experimenting, run `deno task db:reset` to get back to the seed data.
 > Before you start, make sure everything is committed to your git repository.
 
 ## Learning objectives
