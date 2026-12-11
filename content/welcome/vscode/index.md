@@ -129,7 +129,7 @@ Our template contains a simple, modern *doctype* (`<!DOCTYPE html>`) which indic
 
 #### the `<html>` element
 
-The *doctype* is followed by the `<html>` element.
+The *doctype* is followed by the [`<html>`][html element] element.
 This is where **all** the content for the page is stored.
 A valid HTML document consists of a doctype and an `<html>` element **only**.
 
@@ -152,10 +152,10 @@ No other content is allowed inside the `<html>` element.
 
 #### The `<head>` element
 
-The first element within the `<html>` element is the `<head>` element.
+The first element within the `<html>` element is the [`<head>`][head element] element.
 The `<head>` element is not visible on the page, it contains information *about* the document.
 
-In this case, it contains only a `<title>` element.
+In this case, it contains only a [`<title>`][title element] element.
 The content of the `<title>` element is not visible on the page, but it will typically appear in the browser tab when viewing the document.
 
 ```html {hl_lines="3-5"}
@@ -172,13 +172,13 @@ The content of the `<title>` element is not visible on the page, but it will typ
 
 The `<head>` element will typically contain many more elements such as links to stylesheets and scripts and explicit meta data providing information about the document.
 
-> The content of the `<head>` element can be used by the browser but they are also accessible by systems such as google search when their *web crawlers* visit your page.
-> They can be used to e.g. work out the text presented in the google search result.
+> The content of the `<head>` element can be used by the browser but it is also accessible by systems such as google search when their *web crawlers* visit your page.
+> It can be used to e.g. work out the text presented in the google search result.
 
 
 #### The `<body>` element
 
-The `<body>` element is where we will add all the visible parts of the document.
+The [`<body>`][body element] element is where we will add all the visible parts of the document.
 This is typically what we will refer to as the *content* of the document. 
 
 ```html {hl_lines="6-8"}
@@ -253,7 +253,7 @@ So including it on the `<html>` element sets the default language for the whole 
 
 #### The `charset` `<meta>` tag
 
-Inside the `<head>` element we also have a `<meta>` tag (it has no closing tag because it is a `void` element) declaring the *character set* for the document.
+Inside the `<head>` element we also have a [`<meta>`][meta charset] tag (it has no closing tag because it is a [void element]) declaring the *character set* for the document.
 
 ```html {hl_lines="4"}
 <!DOCTYPE html>
@@ -277,7 +277,7 @@ If you did need to use a different character set, this is where you would declar
 #### The `viewport` `<meta>` tag
 
 There's another `<meta>` tag.
-This one is for the viewport.
+This one is for the [viewport].
 
 ```html {hl_lines="5"}
 <!DOCTYPE html>
@@ -317,7 +317,7 @@ Often the browser will *correct* your mistakes automatically.
 However, some mistakes (and collections of mistakes) can cause the browser to misunderstand your document. 
 
 Using the validation errors as guidance is a great way to improve our documents and ensure the browser sees what we were intending. 
-Whilst you are getting used to creating HTML documents, its a good idea to use the validator regularly to check you haven't missed something simple.
+Whilst you are getting used to creating HTML documents, it's a good idea to use the validator regularly to check you haven't missed something simple.
 As you gain experience you will find your documents pass validation more and more often.
 
 ## Using the 'live server' extension
@@ -326,7 +326,7 @@ We will install the *live server* extension to run a simple **HTTP server** from
 
 > The *live server* extension will act as a simple **static file server**. Our web browser will communicate with VSCode over *HTTP* to create a complete development environment for the web.
 >
-> Later we will write our own web server
+> Later we will write our own web server.
 
 
 On the left side of your VSCode window, select the extensions icon (usually the bottom icon) or use *Ctrl + Shift + X* to open the extensions panel and search for "live server" using the search bar at the top of the panel.
@@ -380,7 +380,7 @@ You may be surprised about what you can get away with.
 VSCode is a powerful editor and will allow you to write code in HTML, CSS and JavaScript, (as well as many more languages) with full syntax highlighting and *"intellisense"* auto-completion.
 Using extensions (such as a web server), we can extend the functionality to make VSCode a powerful customised tool, specifically for web development.
 
-This exercise has hopefully been pretty straight forward.
+This exercise has hopefully been pretty straightforward.
 We have learned a simple way to create a template for a new HTML document using the default emmet template in VSCode.
 
 It's important to be aware of the details of the provided template, but you don't need to worry too much about them when coding. 
@@ -408,3 +408,10 @@ In particular, this video will give you a good start.
 [w3c markup validator]: https://validator.w3.org/#validate_by_input
 [this basic tutorial]: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals
 [official vscode videos]: https://code.visualstudio.com/docs/getstarted/introvideos#VSCode
+[html element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/html
+[head element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/head
+[title element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/title
+[body element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/body
+[meta charset]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta#charset
+[void element]: https://developer.mozilla.org/en-US/docs/Glossary/Void_element
+[viewport]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport
