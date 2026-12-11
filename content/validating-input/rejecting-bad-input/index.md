@@ -233,7 +233,7 @@ It is only there when the title was rejected, so most of the time it is `undefin
 - `errors?.title` uses [optional chaining][optional chaining]. If `errors` is `undefined`, `errors?.title` is `undefined` too, rather than throwing a `TypeError`.
 - The message goes in a `<span>` with the id `title-error`, just below the input. With no message, `?? ""` leaves the span empty.
 - [`aria-describedby`][aria-describedby] points the input at that span, so a screen reader reads the message along with the field.
-- [`aria-invalid`][aria-invalid] says whether the field has an error. `Boolean` turns the message (or `undefined`) into `true` or `false`, so it is `"true"` only when there is a message.
+- [`aria-invalid`][aria-invalid] says whether the field has an error. [`Boolean`][boolean] turns the message (or `undefined`) into `true` or `false`, so it is `"true"` only when there is a message.
 
 Try an empty title again.
 This time the form says **Title is a required field.**, just under the input.
@@ -646,7 +646,7 @@ Our [`html` helper][html] escapes it, so the quotes can't end the `value` attrib
 ## Checks in the browser {#browser-checks}
 
 HTML can check some things for us.
-An input with the `required` attribute won't let the browser send an empty form, and `minlength` and `maxlength` can limit its length.
+An input with the [`required`][required attribute] attribute won't let the browser send an empty form, and [`minlength`][minlength] and [`maxlength`][maxlength] can limit its length.
 These are good for our users, because they get an answer straight away, without a trip to the server.
 
 But they are never enough on their own.
@@ -749,7 +749,8 @@ A validator could check `value.trim().length` instead, because [`trim`][trim] re
 
 Both are accepted: the limits are "at least 3" and "no more than 25".
 
-With `minLength(3)` first, an empty title gets **Title must be at least 3 characters.** That's true, but not as helpful as saying the field is required.
+With `minLength(3)` first, an empty title gets **Title must be at least 3 characters.**
+That's true, but not as helpful as saying the field is required.
 The first validator to throw decides the message, so the most basic check goes first.
 
 With the attribute, the browser stops the form before it is sent, and nothing appears in the terminal.
@@ -776,3 +777,7 @@ Without it, the request reaches the server, and our validator sends back the `40
 [aria-invalid]: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-invalid
 [empty]: https://developer.mozilla.org/en-US/docs/Web/CSS/:empty
 [trim]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim
+[boolean]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean/Boolean
+[required attribute]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required
+[minlength]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/minlength
+[maxlength]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength
