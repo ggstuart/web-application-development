@@ -797,7 +797,7 @@ Next, we will start accepting input from our users.
 
 ## Challenge: Experiment with middleware
 
-- Write a second middleware in **server/middleware/logging.js** that logs how long each request took, using `Date.now()` before and after `await next(ctx)`. Register it after `withLogs`. In what order do the log lines appear?
+- Write a second middleware in **server/middleware/logging.js** that logs how long each request took, using [`Date.now()`][date now] before and after `await next(ctx)`. Register it after `withLogs`. In what order do the log lines appear?
 - Register `withErrors` *before* `withLogs`. What does the terminal show for [http://localhost:8000/nope][nope] now, and why?
 
 > Undo your changes, so that your code matches the version above before moving on.
@@ -821,3 +821,4 @@ Next, we will start accepting input from our users.
 [await router]: router-class/middleware/#await-router
 [error cause]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/cause
 [if else]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else
+[date now]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now

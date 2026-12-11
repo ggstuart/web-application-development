@@ -82,7 +82,7 @@ The router already put the `url` on `ctx` [for its own use][router url], so we c
 - Otherwise, [`Number`][number] turns the string into a number.
 
 Anyone can type anything into the query string, so we can't trust it.
-`Number` turns `""` into `0`, `"two"` into `NaN` and `"1.5"` into `1.5`.
+`Number` turns `""` into `0`, `"two"` into [`NaN`][nan] and `"1.5"` into `1.5`.
 [`Number.isSafeInteger`][is safe integer] is only true for a whole number that JavaScript can store exactly, so `NaN`, `1.5` and even `1e30` fail it, and `page < 1` catches zero and negative numbers.
 For now, in all of those cases we use page 1 instead.
 
@@ -575,3 +575,4 @@ A [regular expression][regex] such as `/^[1-9]\d*$/` would also work, but that i
 [page 0x2]: http://localhost:8000/books?page=0x2
 [page spaces]: http://localhost:8000/books?page=%202%20
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions
+[nan]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN

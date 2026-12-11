@@ -100,14 +100,14 @@ HTML can include JavaScript, so a user can type that too.
 
 Visit [`<script>alert('oops')</script>`][oops].
 
-The browser shows an alert saying **oops**, and then another, because the script is in the heading *and* in the message.
+The browser shows an [alert] saying **oops**, and then another, because the script is in the heading *and* in the message.
 The page behind the first alert is still blank, because the browser runs a script as soon as it reaches it, before it has drawn the rest of the page.
 
 {{<figure src="images/xss-alert.webp" alt="A browser alert saying localhost:8000 says oops, over a blank grey page, with the script search in the address bar" caption="The browser ran the script from our search.">}}
 The browser ran code that a user typed, as part of our page.
 
 Scripts don't need a `<script>` element.
-Try [`<img src=x onerror=alert('img')>`][onerror]: the image fails to load, so the browser runs its `onerror` attribute, once for each copy.
+Try [`<img src=x onerror=alert('img')>`][onerror]: the image fails to load, so the browser runs its [`onerror`][onerror attribute] attribute, once for each copy.
 
 This is called [*cross-site scripting*][xss], or XSS.
 Because the script arrives in the link and comes straight back in our response, it is *reflected* cross-site scripting.
@@ -144,7 +144,7 @@ View the page source (**Ctrl+U**) and find the input.
 ```
 
 The user's `"` closed our attribute, and the rest of their search became two new attributes.
-`autofocus` puts the cursor in the box when the page loads, and `onfocus` then runs their code.
+[`autofocus`][autofocus] puts the cursor in the box when the page loads, and `onfocus` then runs their code.
 
 So it isn't enough to remove `<script>`.
 Every value we write into our HTML must be made safe for where it goes, in text and in attributes.
@@ -921,3 +921,6 @@ These are questions to investigate, not changes to keep.
 [page 100]: http://localhost:8000/books?page=100
 [page url]: user-input-and-security/search/#page-url
 [nesting]: user-input-and-security/escaping/#nesting
+[alert]: https://developer.mozilla.org/en-US/docs/Web/API/Window/alert
+[onerror attribute]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/error_event
+[autofocus]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/autofocus
