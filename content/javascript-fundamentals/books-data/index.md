@@ -76,7 +76,7 @@ console.log(books[0]);
 ```
 
 We import the JSON file directly.
-The [`with { type: "json" }`][import attributes] part tells deno to read the file as JSON, so `books` is an array of objects.
+The [`with { type: "json" }`][import attributes] part tells deno to read the file as JSON, so `books` is an array of [objects].
 
 Run it.
 
@@ -393,7 +393,7 @@ The `====` lines are just characters in a string, like the separators we will la
 ## Missing years {#missing-year}
 
 Some books have no year.
-Their `year` is `null`.
+Their `year` is [`null`][null].
 Book 267 in our list is one of them.
 
 Update `formatBook` so that a missing year becomes `"unknown"`, then print that book.
@@ -469,3 +469,5 @@ my-app/
 [array join]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join
 [nullish coalescing]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
 [conditional operator]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator
+[objects]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects
+[null]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null

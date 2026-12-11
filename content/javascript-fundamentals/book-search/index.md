@@ -73,7 +73,7 @@ by John D. Rateliff, J.R.R. Tolkien (2007)
 
 ## Arrow functions {#arrow-functions}
 
-`isMatch` is only used in one place, we can write the function right where it is used instead.
+`isMatch` is only used in one place, so we can write the function right where it is used instead.
 
 **main.js**
 ```JavaScript{hl_lines="12-14"}
@@ -298,7 +298,7 @@ console.log(formatList(matches));
 ```
 
 An [`if`][if else] statement only runs its code when the condition is `true`.
-The [`===`][strict equality] checks that `books.length` is exactly `0`.
+The [`===`][strict equality] checks that [`books.length`][array length] is exactly `0`.
 When it is, `formatList` returns early, and the rest of the function doesn't run.
 
 ```bash {linenos=false}
@@ -612,7 +612,7 @@ The same split between data (models), presentation (views), and the overall logi
 
 - Search for `"rowling"` and for `"Rowling"`. Why do both work?
 - Show all matches when there are ten or fewer, and keep the "…and N more" message otherwise.
-- Add a default parameter to `formatList`, such as `formatList(books, limit = 5)`, and use it from **main.js**.
+- Add a [default parameter][default parameters] to `formatList`, such as `formatList(books, limit = 5)`, and use it from **main.js**.
 - Move `formatBook` into its own file, **formatBook.js**, and import it from **format.js**.
 
 > Keep the four-file structure above before you move on.
@@ -632,3 +632,5 @@ The same split between data (models), presentation (views), and the overall logi
 [modules]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 [export]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export
 [mvc glossary]: https://developer.mozilla.org/en-US/docs/Glossary/MVC
+[array length]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length
+[default parameters]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters
