@@ -64,7 +64,7 @@ In fact, every path that doesn't start with `/assets/` gets our home page, exact
 
 ### Static files
 
-Paths that start with `/assets/` are different, they are passed to `serveDir`.
+Paths that start with `/assets/` are different; they are passed to `serveDir`.
 
 - [http://localhost:8000/assets/icon.svg][assets icon] is `200 OK` with a `content-type` of `image/svg+xml`.
 - [http://localhost:8000/assets/styles.css][assets styles] is `200 OK` with a `content-type` of `text/css; charset=UTF-8`.
@@ -318,7 +318,7 @@ my-app/
 
 ## Challenge: Experiment with status codes
 
-- Visit [http://localhost:8000/?search=deno][search]. Which `if` handles it, and why? Hint: log `url.search` as well as `url.pathname`.
+- Visit [http://localhost:8000/?search=deno][search]. Which `if` handles it, and why? Hint: log [`url.search`][url search] as well as `url.pathname`.
 - Temporarily add a second page at `/temporary` with another `if`, and check its status in the **network** panel.
   Now visit [http://localhost:8000/temporary/][temporary slash], with a slash at the end.
   Why does it get a 404?
@@ -362,3 +362,4 @@ How could we make the not-found page look like the rest of the site?
 [search]: http://localhost:8000/?search=deno
 [temporary slash]: http://localhost:8000/temporary/
 [about]: http://localhost:8000/about
+[url search]: https://developer.mozilla.org/en-US/docs/Web/API/URL/search
