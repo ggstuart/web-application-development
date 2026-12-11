@@ -10,8 +10,9 @@ We will send it with a `POST` request, answer it with a redirect, and teach our 
 
 <!--more-->
 
-> You should have book pages, shelf pages and shelf cards with their covers, from the previous unit.
-> Your database should hold the seeded books and the three seeded shelves, **classics**, **fantasy** and **to read**. If you have been experimenting, run `deno task db:reset` to get back to the seed data.
+> You should have book pages, shelf pages and shelf cards with their covers, from the [previous unit][previous unit].
+> Your database should hold the seeded books and the three seeded shelves, **classics**, **fantasy** and **to read**.
+> If you have been experimenting, run `deno task db:reset` to get back to the seed data.
 > Before you start, make sure everything is committed to your git repository.
 
 ## Learning objectives
@@ -746,3 +747,4 @@ This is why the method matters: a link, a bookmark or a refresh only ever sends 
 [html]: user-input-and-security/escaping/#html
 [rest parameters]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters
 [chain]: router-class/middleware/#chain
+[previous unit]: resources-and-links/
