@@ -187,7 +187,7 @@ The file is sitting right there in our project, but our server doesn't know how 
 ## Serving files with **serveDir**
 
 Files like our icon are *static files*.
-They are not generated dynamically by the server, they are stored on disk as complete files.
+They are not generated dynamically by the server; they are stored on disk as complete files.
 To handle these requests, all we need to do is grab the correct file and build it into a response, with the right `content-type`.
 
 We could write this ourselves, but the deno standard library already has a [serveDir][servedir] function which does exactly this.
@@ -195,7 +195,7 @@ We could write this ourselves, but the deno standard library already has a [serv
 ### Adding a dependency {#jsr-imports}
 
 The standard library is published on [JSR][jsr], a registry of JavaScript packages.
-We can add the [@std/http module][std http] to our application as a dependency using this command in the terminal.
+We can add the [@std/http module][std http] to our application as a dependency using the [`deno add`][deno add] command in the terminal.
 
 ```bash {linenos=false}
 deno add jsr:@std/http
@@ -226,7 +226,7 @@ This is expected.
 It contains the precise versions of all nested dependencies so the project can easily be installed on another machine.
 It needs to be committed into version control along with **deno.json**.
 
-> Don't edit **deno.lock** by hand, deno looks after it.
+> Don't edit **deno.lock** by hand; deno looks after it.
 
 ### Serving the whole folder {#serve-dir}
 
@@ -296,7 +296,7 @@ In the **network** panel, the **icon.svg** request now has a `content-type` of `
 
 > Notice that our `server` function now returns two different kinds of thing.
 > For the home page it returns a `Response`, but `serveDir` returns a [Promise][promise] of a `Response`, because reading a file from disk takes time.
-> `Deno.serve` is happy with either, it waits for the promise to finish and sends the response.
+> `Deno.serve` is happy with either; it waits for the promise to finish and sends the response.
 > We will look at promises properly later.
 
 ### A security problem {#exposing-source}
@@ -375,7 +375,7 @@ export function server(request) {
 }
 ```
 
-We pass `serveDir` a configuration object which specifies
+We pass `serveDir` a configuration object which specifies:
 1. `fsRoot` - the location on the filesystem to look for the requested file.
 1. `urlRoot` - the url root to remove from the path before looking.
 
@@ -470,7 +470,7 @@ body > * {
 }
 ```
 
-There is nothing new here, these are the same kind of rules we wrote in the [Hello world][hello world] exercise.
+There is nothing new here; these are the same kind of rules we wrote in the [Hello world][hello world] exercise.
 Each ruleset has a short comment to remind us what it does.
 
 Refresh the page.
@@ -559,3 +559,4 @@ Is that really the right response for a path that doesn't exist?
 [nope]: http://localhost:8000/assets/nope.css
 [assets icon]: http://localhost:8000/assets/icon.svg
 [assets styles]: http://localhost:8000/assets/styles.css
+[deno add]: https://docs.deno.com/runtime/reference/cli/add/
