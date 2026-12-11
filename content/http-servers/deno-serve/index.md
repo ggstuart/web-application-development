@@ -196,7 +196,8 @@ The warning shows that deno wants to get permission from you before it allows th
 
 #### Give permission to access the network {#permissions}
 
-Type `y` for **"yes, allow"** and press **Enter**, the server should start with this message.
+Type `y` for **"yes, allow"** and press **Enter**.
+The server should start with this message.
 
 ```plaintext {linenos=false}
 ✅ Granted net access to "0.0.0.0:8000".
@@ -623,7 +624,7 @@ my-app/
 Try a few experiments with the Response and Headers constructors.
 
 - Set the status to 500 to indicate an unknown server error.
-- Try various [4xx] codes to indicate client errors
+- Try various [4xx] codes to indicate client errors.
 - Return a [JSON][response json] response using the static `Response.json()` method and see how the `content-type` changes.
 - Add a custom header of your own to the Headers object and find it in the network panel.
 
