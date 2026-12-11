@@ -478,7 +478,7 @@ TypeError: view is not a function
 
 > The path to your project will be different.
 
-{{<figure src="images/internal-server-error.webp" alt="A blank page with the words Internal Server Error in small plain text" caption="Passing `homeView()` instead of `homeView` gives a 500 Internal Server Error.">}}
+{{<figure src="images/internal-server-error.webp" alt="The browser showing the words Internal Server Error in small plain text, with the network panel below showing the localhost request with the status 500" caption="Passing `homeView()` instead of `homeView` gives a 500 Internal Server Error.">}}
 
 This time the `at ...` lines are useful.
 The first two are our own code.
