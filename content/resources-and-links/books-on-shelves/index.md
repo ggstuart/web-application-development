@@ -706,7 +706,7 @@ The shelves page counts each shelf's books with a subquery, and shows up to five
 
 Over the whole unit, books and shelves became *resources*, each with its own address and its own page, and links take us from one to another.
 Everything so far has been read-only: we can look at shelves, but we can't change them.
-In the next unit we will add forms, so that we can make a new shelf, rename it, delete it, and put books on it.
+Over the next few units we will add forms, so that we can make a new shelf, rename it, delete it, and put books on it.
 
 Our project now looks like this.
 
