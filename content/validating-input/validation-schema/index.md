@@ -129,7 +129,7 @@ export function signupView() {
 ```
 
 - The form asks for a username and a password, with a `<label>` for each, just like the new shelf form.
-- The password input has `type="password"`, so the browser hides what is typed.
+- The password input has [`type="password"`][password input], so the browser hides what is typed.
 - The [`autocomplete`][autocomplete] attributes help a password manager. `username` says which field is the username, and `new-password` asks it to suggest a new password, rather than fill in an old one.
 - The form has `method="POST"` but no `action`. A form without an `action` is sent back to the address of the page it is on, so this one will post to **/signup**.
 - The header links to a sign in page, which we haven't written yet.
@@ -1056,3 +1056,4 @@ It could go anywhere after `minLength(8)`, but each field shows one message, so 
 [super]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/super
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions
 [regex test]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test
+[password input]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/password
