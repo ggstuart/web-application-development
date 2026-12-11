@@ -1366,7 +1366,7 @@ function navLink(href, content, path) {
 For everyone else, signed in or not, it's nothing.
 
 Sign in as **adminUser** (the password is `adminUser1!`), and **users** is in the nav.
-There's no such page yet, so it gets the not found page.
+There's no such page yet, so you get the not found page.
 Sign in as **testUser1**, and there's no link at all.
 
 ## A users page {#users-page}

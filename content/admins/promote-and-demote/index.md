@@ -110,7 +110,7 @@ function adminButton(user) {
 - `userCard` takes a second argument, `footer`, and shows it under the badges if there is one, like `shelfCard`.
 - `adminButton` makes the button with `postButton`: **make admin** for an ordinary user, posting to `/users/:userId/promote`, and **remove admin** for an admin, posting to `/users/:userId/demote`.
 
-There are no such routes yet, so the buttons get the not found page.
+There are no such routes yet, so the buttons lead to the not found page.
 **adminUser** has a **remove admin** button on their own card too.
 
 ## Promote {#promote}
@@ -1062,7 +1062,7 @@ The avatar form and the visibility button are still yours alone, because `canCha
 
 Sign in as **adminUser** and open [**testUser1**'s profile][user 1]: **Admin status**, with **make admin**.
 **Public shelves** lists **classics** and **fantasy**; **to read** is private, so it isn't there.
-Press it, and you're back on the users page with **testUser1** an admin.
+Press **make admin**, and you're back on the users page with **testUser1** an admin.
 Your own profile has no admin section, because you can't change your own status.
 
 {{<figure src="images/admin-status.webp" alt="testUser1's profile viewed by adminUser, with Public shelves listing classics and fantasy, and an aside that has only Admin status and a make admin button" caption="An admin can change another user's status from their profile.">}}
@@ -1207,7 +1207,7 @@ Only an admin can remove an admin, and `canChangeAdmin` stops you removing yours
 So whoever removes the second-to-last admin is always left as an admin.
 
 No.
-`createUser` gives every new user `isAdmin` `0`, and only `promoteController` sets it to `1`, behind `requireAdmin`.
+`createUser` gives every new user an `isAdmin` of `0`, and only `promoteController` sets it to `1`, behind `requireAdmin`.
 The only other way is in the database itself, such as **adminUser** in **db/seed.json**.
 
 </details>
