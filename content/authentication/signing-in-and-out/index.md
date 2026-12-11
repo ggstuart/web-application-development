@@ -110,7 +110,7 @@ export async function verifyPassword(password, stored) {
 ```
 
 `verifyPassword` splits the stored string into its salt and hash, runs the typed password through `derive` with the same salt, and compares the two hashes.
-It uses `timingSafeEqual` from `@std/crypto`, so the comparison takes the same time however many bytes match, and its timing can't give the hash away.
+It uses [`timingSafeEqual`][timing safe equal] from [`@std/crypto`][std crypto], so the comparison takes the same time however many bytes match, and its timing can't give the hash away.
 
 Add `@std/crypto` to **deno.json**.
 
@@ -167,7 +167,7 @@ export async function signinController(ctx) {
 
 A missing user or a wrong password gives the same `401` and the same **Invalid credentials** message, with the username kept, so the page doesn't say which usernames exist.
 The fields themselves were valid, so this is not a `400` from `withValidation`.
-It's `401 Unauthorized`: the credentials were not accepted.
+It's [`401 Unauthorized`][401]: the credentials were not accepted.
 
 Correct details flash **Signed in as '…'** and redirect to the home page.
 Nothing remembers the user yet, so the next page doesn't know who signed in.
@@ -212,7 +212,7 @@ The message sits at the top of the form, as a red bar, with no full stop.
 Both inputs point to it with `aria-describedby`, so a screen reader is told about it from either field.
 The username is kept, and the password box is empty.
 
-Open [sign in][signin] as **testUser1** with the wrong password, or with a username that doesn't exist.
+Sign in at [http://localhost:8000/signin][signin] as **testUser1** with the wrong password, or with a username that doesn't exist.
 You get the same message either way.
 
 {{<figure src="images/invalid-credentials.webp" alt="The sign in page with testUser1 in the username field, Invalid credentials as a red bar at the top of the form, and an empty password box" caption="A missing user and a wrong password get the same message.">}}
@@ -270,7 +270,7 @@ export function signin(userId, ctx) {
 `signin(userId, ctx)` sets a cookie called `userId`, holding the user's id.
 
 - It is [`HttpOnly`][http only], so page scripts can't read it, just like the flash cookie.
-- `sameSite: "Lax"` means other sites can't send it with their forms.
+- `sameSite: "Lax"` sets [`SameSite`][same site], which means other sites can't send it with their forms.
 - Its `path` is `/`, so the browser sends it to every page.
 - It has no expiry date, so the browser keeps it until it's closed.
 
@@ -637,7 +637,7 @@ db.exec(`
 
 The sessions table is dropped first, and created after the users table, because each session points at a user.
 Its `id` is a random [UUID][uuid], so it can't be guessed, and `userId` points at the user, so deleting a user deletes their sessions.
-`expires` is `TEXT` holding an ISO date string.
+`expires` is `TEXT` holding an [ISO date string][iso string].
 
 Create **server/models/sessions.js**.
 
@@ -661,7 +661,8 @@ export function getSessionById(id) {
 }
 ```
 
-`createSession` stores `new Date(expires).toISOString()`, and `getSessionById` only returns a session whose expiry is later than now, as an ISO string too.
+`createSession` gives each session a new id with [`crypto.randomUUID`][random uuid].
+It stores `new Date(expires).toISOString()`, and `getSessionById` only returns a session whose expiry is later than now, as an ISO string too.
 ISO strings in the same format sort in time order, so SQLite can compare them as text.
 
 Update **server/tools/authentication.js**.
@@ -695,7 +696,7 @@ export function currentSession(ctx) {
 ```
 
 `signin` now creates a session that lasts a day, `SESSION_LENGTH`, and sets a `sessionId` cookie with the same lifetime instead of the `userId` cookie.
-The cookie has a `maxAge` of one day, so the browser keeps it even if it's closed, unlike the `userId` cookie, which lasted only until the browser was closed.
+The cookie has a [`maxAge`][max age] of one day, so the browser keeps it even if it's closed, unlike the `userId` cookie, which lasted only until the browser was closed.
 
 `currentSession` reads the cookie and looks the session up.
 
@@ -1085,7 +1086,7 @@ export async function createUserController(ctx) {
 `createUserController` now signs them in straight away with `signin`, as soon as `createUser` gives back the new row.
 It welcomes them in a flash and redirects to the home page, just as signing in does.
 
-Open [sign up][signup], register as **alice** with the password `alice123!`, and you land on the home page signed in, with the message **Welcome, alice**.
+Open [http://localhost:8000/signup][signup], register as **alice** with the password `alice123!`, and you land on the home page signed in, with the message **Welcome, alice**.
 
 {{<figure src="images/welcome.webp" alt="The home page after signing up as alice, with a sign out button in the nav, the message Welcome, alice, and Signed in as 'alice' in the footer" caption="A new user is signed in as soon as they sign up.">}}
 
@@ -1232,3 +1233,10 @@ A button in a form that posts only runs when the user presses it.
 [signup]: http://localhost:8000/signup
 [signin]: http://localhost:8000/signin
 [home]: http://localhost:8000/
+[timing safe equal]: https://jsr.io/@std/crypto/doc/timing-safe-equal/~/timingSafeEqual
+[std crypto]: https://jsr.io/@std/crypto
+[401]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401
+[same site]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#samesitesamesite-value
+[iso string]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
+[random uuid]: https://developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID
+[max age]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#max-agenumber
