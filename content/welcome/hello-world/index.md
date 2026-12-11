@@ -81,7 +81,7 @@ The site should open in your browser, looking something like this:
 
 {{<iframe src="./examples/hello-world/step-01" width="1200" height="200">}}{{</iframe>}}
 
-Admittedly its not that impressive, but we are only just beginning.
+Admittedly it's not that impressive, but we are only just beginning.
 
 > Note that the **index.html** file is loaded automatically.
 > *index.html* is a special filename that is often used as the default page which will be served when the user requests a url that points to a directory.
@@ -89,7 +89,7 @@ Admittedly its not that impressive, but we are only just beginning.
 You should see that the `<title>` appears in the browser tab above the page, not as part of the visible page itself.
 The entire page content is made up of our simple `<p>` paragraph element.
 
-The docstring and all the other elements (`<html>`, `<head>` and `<body>`) are providing structure for the document.
+The doctype and all the other elements (`<html>`, `<head>` and `<body>`) are providing structure for the document.
 
 Obviously, this is a very simple document.
 We have to start somewhere.
@@ -111,7 +111,7 @@ We will add a hyperlink to *index.html* to allow the user to navigate to *about.
 </html>
 ```
 
-We have added a second paragraph (`<p>`) containing some text and a hyperlink (an anchor tag `<a>`) pointing to another file *about.html*.
+We have added a second paragraph (`<p>`) containing some text and a hyperlink (an anchor tag [`<a>`][a element]) pointing to another file *about.html*.
 The content of the hyperlink element is the clickable text.
 
 > `<a>` tags are *inline* elements. 
@@ -184,7 +184,7 @@ Update *index.html* as follows.
 </html>
 ```
 
-We've added a `<style>` element within the `<head>` of the document.
+We've added a [`<style>`][style element] element within the `<head>` of the document.
 This allows us to add *CSS rulesets* that modify the way the browser renders the content of the document.
 
 We have added some very simple rules which will apply to the entire document `<body>`.
@@ -248,21 +248,20 @@ Now we can remove the `<style>` elements (and all their content) from our html d
 </html>
 ```
 
-> This is a `<link>` element.
+> This is a [`<link>`][link element] element.
 It represents a link to another file.
-In this case, the **rel**(ationship) to this document is a *stylesheet*.
+In this case, the [**rel**(ationship)][rel] to this document is a *stylesheet*.
 This tells the browser that the file will contain *CSS ruleset* information that should be applied to the document.
 
 Now *all* our pages can have a consistent style, any changes we make to the *style.css* file will be applied to *all* our pages.
 
 {{<iframe src="./examples/hello-world/step-04" width="1200" height="200">}}{{</iframe>}}
 
-> Make sure you use the developer tools in *Chrome* to view the site from a developers perspective.
+> Make sure you use the developer tools in *Chrome* to view the site from a developer's perspective.
 
 ## Upgrading the website
 
-We will end by expanding the pages into more complete documents.
-Giving them a sensible structure within the `<body>` element including a shared `<header>` and `<footer>` and placing the unique page content in a `<main>` element.
+We will end by expanding the pages into more complete documents, giving them a sensible structure within the `<body>` element including a shared [`<header>`][header element] and [`<footer>`][footer element] and placing the unique page content in a [`<main>`][main element] element.
 
 Convert both files into this structure.
 
@@ -292,10 +291,10 @@ Convert both files into this structure.
 </html>
 ```
 
-We've added a navigation element which will create a clickable menu in the same place on both pages.
+We've added a [navigation element][nav element] which will create a clickable menu in the same place on both pages.
 This makes the website feel more coherent.
 
-We can also upgrade the stylesheet to create a page layout using grid and flex.
+We can also upgrade the stylesheet to create a page layout using [grid] and [flex].
 
 ```css
 body {
@@ -368,3 +367,13 @@ In this exercise we have seen that we can use *VSCode* and the *Chrome* browser 
 [title element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title
 [head element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head
 [body element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body
+[a element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a
+[style element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/style
+[link element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link
+[rel]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel
+[grid]: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts
+[flex]: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+[header element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header
+[footer element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/footer
+[main element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/main
+[nav element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav
