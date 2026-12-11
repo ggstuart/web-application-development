@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">A guard decides whether a route continues</title>
+  <desc id="desc">A guard is middleware that checks a condition, such as whether there is a signed-in user. If the answer is yes it calls next and the route continues. If not, it hands over to a fallback controller, such as a redirect to the sign in page.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="398" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">A guard: carry on, or go somewhere else</tspan></text>
+  <rect class="blue" x="30" y="150" width="170" height="80" rx="10"/>
+  <text class="b" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="115" y="178.1">Request</tspan><tspan x="115" y="201.9">POST /shelves</tspan></text>
+  <line class="arrow" x1="205" y1="190" x2="285" y2="190" marker-end="url(#head)"/>
+  <polygon class="amber" points="420,95 560,190 420,285 280,190"/>
+  <text class="mono b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="420" y="180.0">requireUser</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="420" y="208.0">ctx.user ?</tspan></text>
+  <line class="arrow g" x1="565" y1="190" x2="645" y2="190" marker-end="url(#head-g)"/>
+  <text class="b" font-size="17" text-anchor="middle" dominant-baseline="middle" fill="#15803d"><tspan x="605" y="172.0">yes</tspan></text>
+  <rect class="green" x="650" y="140" width="280" height="100" rx="10"/>
+  <text font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="790" y="167.5">next(ctx)</tspan><tspan x="790" y="190.0">the rest of the route</tspan><tspan x="790" y="212.5">runs</tspan></text>
+  <line class="arrow r" x1="420" y1="290" x2="420" y2="325" marker-end="url(#head-r)"/>
+  <text class="b" font-size="17" text-anchor="start" dominant-baseline="middle" fill="#dc2626"><tspan x="445" y="308.0">no</tspan></text>
+  <rect class="red" x="200" y="330" width="440" height="54" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="420" y="357.0">fallback(ctx): redirect to /signin</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="780" y="340.0">Guards go first:</tspan><tspan x="780" y="360.0">they only need to know who you are</tspan></text>
+</svg>
