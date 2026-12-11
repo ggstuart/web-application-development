@@ -281,7 +281,7 @@ It drops the table, creates it again and seeds it once.
 > Running `db:create` twice is safe, because it drops the table and creates it again.
 > However many times we run it, we end up with the same empty table.
 > An operation like this is called [*idempotent*][idempotent].
-> `db:seed` is not idempotent, running it twice gave us 2,000 rows.
+> `db:seed` is not idempotent; running it twice gave us 2,000 rows.
 > That's why `db:reset` runs `db:create` before `db:seed`, so the whole reset is safe to repeat.
 > Idempotency is an important concept in HTTP, and we will come across it again later.
 

@@ -92,7 +92,7 @@ We changed the data, so the attribution says what we changed, and our version is
 > With data like this, it's also a condition of using it at all.
 
 > The cover images belong to their publishers.
-> We only link to them, we don't copy them into our project.
+> We only link to them; we don't copy them into our project.
 
 Nothing uses the data yet, so our website is unchanged.
 
@@ -420,7 +420,7 @@ This time we set the columns.
 - [*grid-template-columns*][grid-template-columns] describes the columns.
 - [`repeat(auto-fill, …)`][repeat] makes as many columns as will fit.
 - [`minmax(15rem, 1fr)`][minmax] makes each column at least *15rem* wide, and shares out any space left over equally.
-- *gap* puts space between the books.
+- [*gap*][gap] puts space between the books.
 - `padding: 0` and `list-style: none` remove the indent and bullets that a list has *by default*.
 
 Refresh [http://localhost:8000/books][books] and change the width of the window.
@@ -505,7 +505,7 @@ Then add a `.card` rule to the end of the file.
 }
 ```
 
-[`> div:last-child`][last-child] is nested inside `.card`, like the `& > header` in our `body` rule.
+[`> div:last-child`][last-child] is [nested][css nesting] inside `.card`, like the `& > header` in our `body` rule.
 It means the last `<div>` directly inside a card, which holds the text.
 The headings and paragraphs inside a card lose their margins and are all the same size, as the comment says.
 
@@ -723,7 +723,7 @@ Each cover is requested just before it comes into view.
 ## Conclusion
 
 We added a books page, our first page to show data.
-We followed the same pattern as before, a view, a controller and one more `if` in **server/main.js**.
+We followed the same pattern as before: a view, a controller and one more `if` in **server/main.js**.
 We wrote our first model, the M in model-view-controller, which reads the books from **db/books.json**.
 `render` gained a `data` option, so the controller can pass the books from the model to the view.
 We turned the first 16 books into HTML with `map` and `join`, and laid out each book as a card, with a grid inside a grid.
@@ -811,3 +811,5 @@ Where else could our books live, and what would we need to change if we moved th
 [overflow-wrap]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap
 [align-content]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-content
 [fr]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/flex_value
+[gap]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap
+[css nesting]: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using
