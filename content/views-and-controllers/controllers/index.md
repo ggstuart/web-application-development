@@ -313,7 +313,7 @@ This is [*destructuring*][destructuring].
 `{ status, title }` takes two properties out of the options object at once, each into its own variable.
 Then `{ title }` builds a new object for `layout`, with a `title` property holding our `title` variable.
 
-> `{ title }` is short for `{ title: title }`.
+> `{ title }` is [short for][shorthand properties] `{ title: title }`.
 > We did the same with `{ headers }` and `{ headers, status }`.
 
 Finally, give the not-found route a title in **server/main.js**.
@@ -694,3 +694,4 @@ How could we describe our routes as data, rather than as code?
 [mvc]: views-and-controllers/views/#mvc
 [about challenge]: http-servers/missing-pages/#about-challenge
 [about]: http://localhost:8000/about
+[shorthand properties]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#property_definitions
