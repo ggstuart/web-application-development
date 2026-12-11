@@ -307,6 +307,8 @@ The browser followed it with a `GET` to `/shelves/4`, which got a `200`.
 
 {{<figure src="images/post-redirect-get.webp" alt="The new poetry shelf page, with the network panel below listing a POST to shelves with status 303, then a GET to shelves/4 with status 200" caption="The POST gets a 303, and the browser follows it with a GET.">}}
 
+{{<figure src="images/post-redirect-get-headers.webp" alt="The same page, with the Headers tab open on the POST to shelves, showing the response headers Content-Length 0 and Location /shelves/4" caption="The 303 response has a location header that points to the new shelf.">}}
+
 ```plaintext {linenos=false}
 
 ============================

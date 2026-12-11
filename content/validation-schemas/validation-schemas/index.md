@@ -1052,7 +1052,7 @@ RESPONSE 303
 ============================
 ```
 
-{{<figure src="images/rename-rejected.webp" alt="The classics shelf page with ab in the rename form and Title must be at least 3 characters. under it" caption="A rejected title comes back to the shelf page.">}}
+{{<figure src="images/rename-rejected.webp" alt="The classics shelf page at /shelves/1/edit, with ab in the rename form and Title must be at least 3 characters. under it" caption="A rejected title comes back to the shelf page.">}}
 
 ## Conclusion
 
