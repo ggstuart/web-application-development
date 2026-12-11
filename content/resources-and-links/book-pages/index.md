@@ -694,13 +694,13 @@ There are 1,000 books, with ids from 1 to 1,000, so `getBookById(1001)` finds no
 
 `Number` is forgiving.
 `Number("01")`, `Number("1.0")` and `Number("0x1")` are all `1`, so all three addresses show **The Hunger Games**.
-The same idea as the stricter page number would turn them away.
+The stricter check we used for the page number would turn them away.
 
 `/books/:bookId` doesn't match **/books/1/**, because the forward slash is not in the pattern, so the router finds no matching route and throws its own `NotFoundError`.
 
 The `*` in `/assets/*` is a group too, but it has no name, so it is numbered instead.
 For **/assets/styles.css**, `ctx.params` is `{ "0": "styles.css" }`.
-Patterns with additional wildcards would add numbered entries in order of appearance. 
+Patterns with additional wildcards would add numbered entries in order of appearance.
 
 </details>
 
