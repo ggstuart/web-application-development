@@ -4,7 +4,7 @@ type: exercise
 weight: 20
 ---
 
-In this exercise, we will use the browser developer tools to provide a developers view of a website.
+In this exercise, we will use the browser developer tools to provide a developer's view of a website.
 
 <!--more-->
 
@@ -30,11 +30,11 @@ It looks something like this:
 {{<figure src="images/chrome.png" caption="Google Chrome, showing this page under development">}}
 
 Almost all the window is taken up by the content of the page.
-The window includes tabs at the top to open multiple pages at once and a thin toolbar with the url and a few buttons like *back*, *forward* and *reload* etc..
+The window includes tabs at the top to open multiple pages at once and a thin toolbar with the url and a few buttons like *back*, *forward* and *reload* etc.
 
 > If you want to remove this then pressing *F11* should toggle full screen mode on and off.
 
-Scroll around the page from a users perspective.
+Scroll around the page from a user's perspective.
 Notice the structure.
 
 There is a header at the top with the module title.
@@ -57,12 +57,12 @@ You can also try viewing this site on a mobile device, notice the differences.
 {{<iframe src="welcome" width="400" height="600">}}{{</iframe>}}
 
 
-Now we will inspect the structure of the page from a developers perspective.
+Now we will inspect the structure of the page from a developer's perspective.
 
 
 ## The browser developer tools
 
-The Chromium DevTools provide a developers view of an HTML document and the browser state.
+The Chromium DevTools provide a developer's view of an HTML document and the browser state.
 When developing a site, you should be regularly checking the developer tools to inspect the site, to try alternative solutions, to make sure you understand how the browser is interpreting your code and to emulate different devices.
 
 To open devTools I usually use *F12* on linux, others use *ctrl+shift+I* or right-click and choose 'inspect'.
@@ -93,7 +93,7 @@ In particular, we will be using the *Elements* panel to inspect the *Document Ob
 
 Try to find the following element within the nested structure.
 
->This element is a `<blockquote>`.
+>This element is a [`<blockquote>`][blockquote element].
 You should see that it contains two `<p>` elements. 
 >
 >The `<p>` elements are paragraphs and they are separated by top and bottom margins.
@@ -134,7 +134,7 @@ Style rules can be edited also.
 When an element is selected in the *elements* tab, you should see all the style rules applied to the selected element.
 
 When your mouse is hovering over the style rules, each rule has a checkbox next to it which allows you to temporarily remove the rule completely.
-Its also possible to edit the rules and add new rules.
+It's also possible to edit the rules and add new rules.
 
 > The interface is complex and sophisticated.
 > With practice, you will gradually learn how to make good use of it.
@@ -171,7 +171,7 @@ Find the console tab and open the console.
 This can be toggled on and off by pressing *escape*.
 
 Through the console it is possible to interact with the browser.
-In particular, we are interested in interacting with the *document object model* using the browsers *document* API.
+In particular, we are interested in interacting with the *document object model* using the browser's [*document*][document] API.
 
 > In this module, we won't dig deep into JavaScript.
 > We only want to introduce the most basic concepts.
@@ -228,3 +228,5 @@ These tools are **critical** when working in web development.
 [the google chrome developers channel]: https://www.youtube.com/@ChromeDevs
 [placecats.com]: https://placecats.com
 [css animations in the mozilla developer network]: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations
+[blockquote element]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/blockquote
+[document]: https://developer.mozilla.org/en-US/docs/Web/API/Document
