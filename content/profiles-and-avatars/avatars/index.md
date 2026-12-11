@@ -707,7 +707,7 @@ a .avatar {
 }
 ```
 
-`1lh` is the height of one line of text, and `0.5ch` is half the width of a character, a small gap before the name.
+[`1lh`][lh] is the height of one line of text, and [`0.5ch`][ch] is half the width of a character, a small gap before the name.
 
 The signed-in user comes from `getUserById`, which already returns their `avatarId`.
 Update the `authLinks` function in **server/views/layout.js**.
@@ -2162,6 +2162,8 @@ That will change when profiles can be private.
 [deno read file]: https://docs.deno.com/api/deno/~/Deno.readFile
 [deno eval]: https://docs.deno.com/runtime/reference/cli/eval/
 [object fit]: https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit
+[lh]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length#lh
+[ch]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length#ch
 [input file]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/file
 [accept]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/accept
 [enctype]: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form#enctype

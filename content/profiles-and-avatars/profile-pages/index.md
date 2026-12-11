@@ -6,7 +6,7 @@ author: Dr Graeme Stuart
 ---
 
 In this exercise we will list everyone's shelves on the home page, and say whose they are.
-Each user will get a profile page that lists their shelves, with a link to your own profile in the nav.
+Each user will get a profile page that lists their shelves, and you will get a link to your own profile in the nav.
 
 <!--more-->
 
