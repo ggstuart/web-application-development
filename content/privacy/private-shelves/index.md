@@ -1669,7 +1669,7 @@ These are questions to investigate, not changes to keep.
 
 - Make a new shelf on My shelves. Which section is it in, and why?
 - As **testUser2**, open [a book's page][book 1]. Which shelves are you offered, and why doesn't the page need to ask `canUseShelf` about each one?
-- In **tools/permissions.js**, try to `import { isOwner }` in **server/main.js**. What happens, and why is that a good thing?
+- In **server/main.js**, try to `import { isOwner }` from **tools/permissions.js**. What happens, and why is that a good thing?
 - Write down a predicate that would answer *can this user share this shelf?*, so that the honest data rule holds. Don't add it to your code: it comes in the next unit.
 
 <details>
