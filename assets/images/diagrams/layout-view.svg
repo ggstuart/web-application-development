@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Views and a shared layout</title>
+  <desc id="desc">Each view returns only its own content. The layout function wraps that content in the shared HTML document, header and footer.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="418" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">Views make the content, the layout wraps it</tspan></text>
+  <rect class="blue" x="30" y="90" width="220" height="70" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="140" y="113.8">homeView()</tspan><tspan x="140" y="136.3">&lt;h1&gt;Home&lt;/h1&gt;…</tspan></text>
+  <rect class="blue" x="30" y="180" width="220" height="70" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="140" y="203.8">booksView()</tspan><tspan x="140" y="226.3">&lt;h1&gt;Books&lt;/h1&gt;…</tspan></text>
+  <rect class="blue" x="30" y="270" width="220" height="70" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="140" y="293.8">notFoundView()</tspan><tspan x="140" y="316.3">&lt;h1&gt;Not found&lt;/h1&gt;</tspan></text>
+  <line class="arrow" x1="255" y1="125" x2="335" y2="200" marker-end="url(#head)"/>
+  <line class="arrow" x1="255" y1="215" x2="335" y2="215" marker-end="url(#head)"/>
+  <line class="arrow" x1="255" y1="305" x2="335" y2="230" marker-end="url(#head)"/>
+  <rect class="green" x="340" y="80" width="330" height="300" rx="10"/>
+  <text class="mono b" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="505" y="104.0">layout(content)</tspan></text>
+  <text class="mono" font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="360" y="140.0">&lt;!doctype html&gt;</tspan></text>
+  <text class="mono" font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="360" y="165.0">&lt;html&gt; &lt;head&gt; … &lt;/head&gt;</tspan></text>
+  <text class="mono" font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="360" y="190.0">&lt;body&gt;</tspan></text>
+  <rect class="grey" x="380" y="205" width="250" height="34" rx="6"/>
+  <text class="mono" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="505" y="222.0">&lt;header&gt; nav &lt;/header&gt;</tspan></text>
+  <rect class="amber" x="380" y="247" width="250" height="50" rx="6"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="505" y="272.0">${content}</tspan></text>
+  <rect class="grey" x="380" y="305" width="250" height="34" rx="6"/>
+  <text class="mono" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="505" y="322.0">&lt;footer&gt; … &lt;/footer&gt;</tspan></text>
+  <text class="mono" font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="360" y="360.0">&lt;/body&gt; &lt;/html&gt;</tspan></text>
+  <line class="arrow" x1="675" y1="230" x2="745" y2="230" marker-end="url(#head)"/>
+  <rect class="box" x="750" y="170" width="180" height="120" rx="10"/>
+  <text class="b" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="840" y="217.5">A complete</tspan><tspan x="840" y="242.5">HTML page</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="840" y="310.0">Change the layout once,</tspan><tspan x="840" y="330.0">every page changes</tspan></text>
+</svg>

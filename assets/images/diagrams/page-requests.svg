@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" width="960" height="525" role="img" aria-labelledby="title desc">
+  <title id="title">One page leads to several requests</title>
+  <desc id="desc">The browser requests the page, then the stylesheet and icon that the page links to, and also asks for /favicon.ico on its own.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="523" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">One page, several requests</tspan></text>
+  <rect class="blue" x="40" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="130" y="85.0">Browser</tspan></text>
+  <rect class="green" x="740" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="830" y="85.0">Server</tspan></text>
+  <line class="life" x1="130" y1="110" x2="130" y2="490"/>
+  <line class="life" x1="830" y1="110" x2="830" y2="490"/>
+  <text class="mono b" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="135.0">GET /</tspan></text>
+  <line class="arrow u" x1="132" y1="150" x2="826" y2="150" marker-end="url(#head-u)"/>
+  <line class="arrow g" x1="828" y1="174" x2="134" y2="174" marker-end="url(#head-g)"/>
+  <text class="mono muted" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="192.0">200 OK  text/html</tspan></text>
+  <text class="mono b" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="227.0">GET /assets/styles.css</tspan></text>
+  <line class="arrow u" x1="132" y1="242" x2="826" y2="242" marker-end="url(#head-u)"/>
+  <line class="arrow g" x1="828" y1="266" x2="134" y2="266" marker-end="url(#head-g)"/>
+  <text class="mono muted" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="284.0">200 OK  text/css</tspan></text>
+  <text class="mono b" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="319.0">GET /assets/icon.svg</tspan></text>
+  <line class="arrow u" x1="132" y1="334" x2="826" y2="334" marker-end="url(#head-u)"/>
+  <line class="arrow g" x1="828" y1="358" x2="134" y2="358" marker-end="url(#head-g)"/>
+  <text class="mono muted" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="376.0">200 OK  image/svg+xml</tspan></text>
+  <text class="mono b" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="411.0">GET /favicon.ico</tspan></text>
+  <line class="arrow u" x1="132" y1="426" x2="826" y2="426" marker-end="url(#head-u)"/>
+  <line class="arrow r" x1="828" y1="450" x2="134" y2="450" marker-end="url(#head-r)"/>
+  <text class="mono muted" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="468.0">404 Not Found</tspan></text>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="505.0">The page links to a stylesheet and an icon, so the browser asks for those too.</tspan></text>
+</svg>
