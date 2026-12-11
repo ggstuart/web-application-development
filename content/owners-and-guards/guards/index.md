@@ -112,6 +112,8 @@ RESPONSE 303
 ============================
 ```
 
+{{<figure src="images/please-sign-in.webp" alt="The sign in page at /signin, with empty username and password boxes and the message Please sign in to continue near the bottom right" caption="Signed out, creating a shelf sends you to sign in instead.">}}
+
 Try making a shelf with an empty title too.
 You see the form's error message, not the sign in page.
 `validateNewShelf` runs before `createShelfController`, so the title is checked before we ever ask who you are.
