@@ -104,6 +104,7 @@ The browser shows an alert saying **oops**, and then another, because the script
 The page behind the first alert is still blank, because the browser runs a script as soon as it reaches it, before it has drawn the rest of the page.
 
 {{<figure src="images/xss-alert.webp" alt="A browser alert saying localhost:8000 says oops, over a blank grey page, with the script search in the address bar" caption="The browser ran the script from our search.">}}
+
 The browser ran code that a user typed, as part of our page.
 
 Scripts don't need a `<script>` element.
@@ -137,6 +138,7 @@ Visit [this search][value attack].
 The box comes back empty, and an alert says **value**.
 
 {{<figure src="images/xss-value.webp" alt="A browser alert saying localhost:8000 says value, over the books page. The search box behind it is empty, and the No books match message shows the attribute text that was typed" caption="Every time the box gets focus, it runs the user’s code.">}}
+
 View the page source (**Ctrl+U**) and find the input.
 
 ```html
