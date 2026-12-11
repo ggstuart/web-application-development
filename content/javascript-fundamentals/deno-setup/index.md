@@ -16,7 +16,7 @@ By the end of this exercise you should be able to:
 
 - Install Deno and check that it works
 - Create a JavaScript file and run it with `deno`
-- Use `console.log`, `const` and a `for...of` loop
+- Use [`console.log`][console.log], `const` and a `for...of` loop
 
 ## Installing deno
 
@@ -70,7 +70,7 @@ Open the PowerShell terminal in VSCode (**Ctrl + @**) and run the script.
 deno main.js
 ```
 
-> We are running the **deno** programme and passing it the path to the JavaScript code we want to execute.
+> We are [running the **deno** programme][deno run] and passing it the path to the JavaScript code we want to execute.
 
 You should see the output printed in the terminal.
 
@@ -133,3 +133,5 @@ We used `console.log` to write to the terminal, `const` to name a value, and `fo
 [array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
 [for of]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of
 [while]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while
+[console.log]: https://developer.mozilla.org/en-US/docs/Web/API/console/log_static
+[deno run]: https://docs.deno.com/runtime/reference/cli/run/
