@@ -119,7 +119,7 @@ The browser built the query string for us, from the input's `name` and what we t
 
 Now search for **harry potter**.
 The URL is `/books?q=harry+potter`.
-A space isn't allowed in a URL, so the browser *encodes* it as `+`.
+A space isn't allowed in a URL, so the browser [*encodes*][percent-encoding] it as `+`.
 Other characters are encoded too, such as `"` which becomes `%22`.
 
 The page still shows the first 16 of all our books, because our server doesn't read `q` yet.
@@ -946,3 +946,4 @@ These are questions to investigate, not changes to keep.
 [child combinator]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Child_combinator
 [grid-column]: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column
 [trim]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim
+[percent-encoding]: https://developer.mozilla.org/en-US/docs/Glossary/Percent-encoding
