@@ -11,7 +11,7 @@ This will require some routing logic and will create opportunities to avoid repe
 <!--more-->
 
 > Before you start, make sure everything is committed to your git repository. 
-You should have a working **hello world** page from the [previous exercise]({{< ref "/http-servers/deno-serve" >}}). 
+You should have a working **hello world** page from the [previous exercise][previous exercise]. 
 
 ## Learning objectives
 
@@ -333,3 +333,4 @@ tasks/
 [http://localhost:8000/missing]: http://localhost:8000/missing
 [destructuring]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring
 [validator]: https://validator.w3.org/#validate_by_input
+[previous exercise]: http-servers/deno-serve/

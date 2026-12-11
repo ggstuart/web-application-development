@@ -20,7 +20,7 @@ To handle these requests, all we need to do is grab the correct file and build i
 
 ## Add a logo file to the site
 
-> The **favicon.ico** file is being requested because the HTML standard says that if no icon is specified by a document, that the browser should make requests for **favicon.ico**. 
+> The **favicon.ico** file is being requested because the HTML standard says that if no icon is specified by a document, the browser should make requests for **favicon.ico**. 
 We will add an explicit icon to take control.
 
 Update **layout.js** to include a linked icon at **href="/assets/icon.svg"** and move the stylesheet to **href="/assets/styles.css"**.

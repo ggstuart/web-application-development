@@ -241,7 +241,7 @@ export function itemController(ctx) {
 }
 ```
 
-You should see, if you click the **items** link in the menu, that the terminal shows "GET" and if you submit the form, the terminal shows "POST".
+If you click the **items** link in the menu, you should see that the terminal shows "GET", and if you submit the form, the terminal shows "POST".
 
 ### Log the incoming data
 
@@ -360,7 +360,7 @@ To fix the problem, we must avoid returning an HTML response when we update our 
 Rather, we should return a response with a [**303**][303] status code. 
 The 303 status means "See Other" and is associated with a [**Location**][location] header which points to a location where the result of the operation can be seen.
 
-> When the web browser receives a response with a 303 status code, it will look for the location header and make a GET  request to the specified resource.
+> When the web browser receives a response with a 303 status code, it will look for the location header and make a GET request to the specified resource.
 
 In practice, this means we need a **redirect** helper function we can call whenever we want to return a 303 response with a location header.
 
@@ -533,7 +533,7 @@ In this case we added the ability to submit a new item to our list.
 We needed to extract the form data from the request, pass it into our model and return a `303: See Other` response using our new **redirect** function to direct the browser to the newly created resource.
 
 > We are trusting the user completely.
-> Try submitting an empty label, or a label containing some HTML such as `<b>hello</b>`.
+> Try submitting an empty label, or a label containing some HTML such as `<strong>hello</strong>`.
 > The label is inserted directly into our HTML, which is a serious security problem known as cross-site scripting (XSS).
 > We will deal with validation and XSS in the next unit.
 
