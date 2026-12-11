@@ -27,7 +27,7 @@ This will be the first of a long series of exercises which build towards a compl
 
 Before you start, you should create a new empty folder, open it in VSCode and initialise a git repository.
 
-> See [Getting Started with Git and Github]({{< ref "/extras/git-in-vscode" >}}) for details. 
+> See [Getting Started with Git and Github][git in vscode] for details. 
 
 ## Create a hello world script
 
@@ -84,7 +84,7 @@ Now you should be able to execute the task from the terminal like this.
 deno task hello
 ```
 
-All this does is lookup the command in **deno.json** and executes it.
+All this does is look up the command in **deno.json** and execute it.
 Deno prints the command it is running, followed by the output.
 
 ```plaintext{linenos=false}
@@ -143,7 +143,7 @@ Execute the task from the terminal as before.
 deno task hello
 ```
 
-You should see the output is printed to the terminal.
+You should see the output printed in the terminal.
 
 ```plaintext{linenos=false}
 Task hello deno tasks/hello.js
@@ -168,3 +168,4 @@ Every task points to a module in the **tasks** folder.
 [while loops]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while
 
 [deno setup]: javascript-fundamentals/deno-setup/
+[git in vscode]: extras/git-in-vscode/

@@ -125,7 +125,7 @@ Each request contains:
 - A URL
 - The headers we saw in the browser developer tools.
 
-Loading the page once, results in multiple requests:
+Loading the page once results in multiple requests:
 
 - "http://localhost:8000/"
 - "http://localhost:8000/favicon.ico"
