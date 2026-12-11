@@ -165,7 +165,7 @@ In the **network** panel, the **localhost** row is red.
 Its status is **(failed)** because no response came back.
 Select it and you will see `net::ERR_CONNECTION_REFUSED`.
 
-{{<figure src="images/connection-refused.webp" alt="Chrome showing This site can't be reached and localhost refused to connect, with the network panel below showing a red localhost row with the status (failed) net::ERR_CONNECTION_REFUSED" caption="With no server running, the browser can't connect and the request fails.">}}
+{{<figure src="images/connection-refused.webp" alt="Chrome showing This site can't be reached and localhost refused to connect, with the network panel below filtered to Doc, showing red localhost rows with the status (failed) and (canceled)" caption="With no server running, the browser can't connect and the request fails.">}}
 
 > Firefox shows **Unable to connect** instead.
 
@@ -269,7 +269,7 @@ Look at the **network** panel again.
 This time the request succeeded.
 Click on the **localhost** entry and it should look something like this, although yours will be somewhat different.
 
-![the network panel shows a blank response](/images/blank-response.png)
+{{<figure src="images/blank-response.webp" alt="Chrome showing a blank page, with the network panel docked on the right and open on the localhost request, showing Status Code 200 OK and Content-Length 0" caption="The request worked: the status is 200 OK, but the response is empty.">}}
 
 My browser issued the following HTTP request.
 Understanding all this is not necessary.
@@ -585,7 +585,7 @@ You should recognise this structure from the [Hello world][hello world] exercise
 Refresh the page.
 The heading looks the same, but the browser tab now shows **Bookshelves** as the page title.
 
-{{<figure src="images/tab-title-bookshelves.webp" alt="The top of the browser window, with the tab titled Bookshelves above the hello world heading" caption="The tab now shows our page title, Bookshelves.">}}
+{{<figure src="images/tab-title-bookshelves.webp" alt="The browser window, with the tab titled Bookshelves above the hello world heading" caption="The tab now shows our page title, Bookshelves.">}}
 
 The response in the **network** panel has the same headers, with a bigger `content-length`.
 

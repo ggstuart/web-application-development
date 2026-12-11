@@ -66,7 +66,7 @@ export function server(request) {
 
 Refresh the page and you should see the new heading and a short paragraph.
 
-{{<figure src="images/welcome-unstyled.webp" alt="A plain page with the heading Welcome to Bookshelves and the line Organise your books with bookshelves, in the browser's default font" caption="Our new heading and paragraph, in the browser's default style.">}}
+{{<figure src="images/welcome-unstyled.webp" alt="The browser showing a plain page with the heading Welcome to Bookshelves and the line Organise your books with bookshelves, in the browser's default font" caption="Our new heading and paragraph, in the browser's default style.">}}
 
 ## Which file was requested? {#url-pathname}
 
@@ -281,7 +281,7 @@ You should see our icon in the browser tab.
 
 > Again, you might need a hard refresh (**Ctrl + Shift + R**).
 
-{{<figure src="images/tab-icon.webp" alt="The top of the browser window, with our Bookshelves icon and title in the tab above the welcome heading" caption="Our icon now appears in the browser tab.">}}
+{{<figure src="images/tab-icon.webp" alt="The browser window, with our Bookshelves icon and title in the tab above the welcome heading" caption="Our icon now appears in the browser tab.">}}
 
 Check the terminal.
 
