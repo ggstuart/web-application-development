@@ -10,9 +10,15 @@ params:
 Our request handler chooses a controller with a chain of `if` statements.
 
 ```js
-if (url.pathname === "/") return homeController(ctx);
-if (url.pathname === "/books") return booksController(ctx);
-if (url.pathname.startsWith("/assets/")) return staticController(ctx);
+if (url.pathname.startsWith("/assets/")) {
+    return staticController(ctx);
+}
+if (url.pathname === "/") {
+    return homeController(ctx);
+}
+if (url.pathname === "/books") {
+    return booksController(ctx);
+}
 return notFoundController(ctx);
 ```
 

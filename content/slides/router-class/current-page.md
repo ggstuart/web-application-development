@@ -10,7 +10,7 @@ params:
 With `ctx` in the layout, the nav can tell which page we're on.
 
 ```html
-<a href="/books" aria-current="page">Books</a>
+<a href="/books" aria-current="page">books</a>
 ```
 
 > [aria-current](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-current) tells screen readers which link is the current page.

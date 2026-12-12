@@ -23,7 +23,9 @@ throw new NotFoundError("No route for /nope");
 try {
     return app.handle(ctx);
 } catch (error) {
-    if (error instanceof NotFoundError) return notFoundController(ctx);
+    if (error instanceof NotFoundError) {
+        return notFoundController();
+    }
     throw error;
 }
 ```
