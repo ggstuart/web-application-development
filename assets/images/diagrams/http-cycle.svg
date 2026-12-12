@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">The HTTP request and response cycle</title>
+  <desc id="desc">A browser sends a request with a method, path and headers. The server answers with a response holding a status, headers and a body.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="418" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="38.0">One request, one response</tspan></text>
+  <rect class="blue" x="30" y="90" width="190" height="270" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="125" y="211.3">Browser</tspan><tspan x="125" y="238.8">(the client)</tspan></text>
+  <rect class="green" x="740" y="90" width="190" height="270" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="835" y="211.3">Server</tspan><tspan x="835" y="238.8">(our code)</tspan></text>
+  <rect class="box" x="250" y="80" width="460" height="110" rx="10"/>
+  <text class="b" font-size="20" text-anchor="start" dominant-baseline="middle" fill="#0369a1"><tspan x="270" y="100.0">Request</tspan></text>
+  <text class="mono" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="270" y="132.0">GET /books?page=2 HTTP/1.1</tspan></text>
+  <text class="mono muted" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="270" y="160.0">accept: text/html</tspan></text>
+  <line class="arrow u" x1="225" y1="210" x2="735" y2="210" marker-end="url(#head-u)"/>
+  <line class="arrow g" x1="735" y1="245" x2="225" y2="245" marker-end="url(#head-g)"/>
+  <rect class="box" x="250" y="265" width="460" height="135" rx="10"/>
+  <text class="b" font-size="20" text-anchor="start" dominant-baseline="middle" fill="#15803d"><tspan x="270" y="285.0">Response</tspan></text>
+  <text class="mono" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="270" y="317.0">HTTP/1.1 200 OK</tspan></text>
+  <text class="mono muted" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="270" y="345.0">content-type: text/html</tspan></text>
+  <text class="mono" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="270" y="375.0">&lt;!doctype html&gt; …</tspan></text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">A router chooses a controller</title>
+  <desc id="desc">The router compares the request path with each registered route pattern in turn. The first match runs its controller. If nothing matches, the router throws a NotFoundError.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="458" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">The router chooses the controller</tspan></text>
+  <rect class="blue" x="30" y="150" width="170" height="80" rx="10"/>
+  <text class="b" font-size="21" text-anchor="middle" dominant-baseline="middle"><tspan x="115" y="176.9">Request</tspan><tspan x="115" y="203.1">/books</tspan></text>
+  <line class="arrow" x1="205" y1="190" x2="265" y2="190" marker-end="url(#head)"/>
+  <rect class="box" x="270" y="70" width="420" height="260" rx="10"/>
+  <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="96.0">Router  (tried in the order registered)</tspan></text>
+  <rect class="grey" x="290" y="120" width="380" height="50" rx="6"/>
+  <text class="mono" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="305" y="145.0">/assets/*</tspan></text>
+  <text class="mono" font-size="18" text-anchor="end" dominant-baseline="middle"><tspan x="655" y="145.0">staticController</tspan></text>
+  <rect class="grey" x="290" y="180" width="380" height="50" rx="6"/>
+  <text class="mono" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="305" y="205.0">/</tspan></text>
+  <text class="mono" font-size="18" text-anchor="end" dominant-baseline="middle"><tspan x="655" y="205.0">homeController</tspan></text>
+  <rect class="green" x="290" y="240" width="380" height="50" rx="6"/>
+  <text class="mono b" font-size="19" text-anchor="start" dominant-baseline="middle"><tspan x="305" y="265.0">/books</tspan></text>
+  <text class="mono b" font-size="18" text-anchor="end" dominant-baseline="middle"><tspan x="655" y="265.0">booksController</tspan></text>
+  <line class="arrow g" x1="675" y1="265" x2="755" y2="230" marker-end="url(#head-g)"/>
+  <rect class="green" x="760" y="180" width="175" height="90" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="847.5" y="213.8">booksController</tspan><tspan x="847.5" y="236.3">(ctx)</tspan></text>
+  <path class="arrow r" d="M480,335 L480,370" fill="none" marker-end="url(#head-r)"/>
+  <rect class="red" x="250" y="375" width="460" height="60" rx="10"/>
+  <text class="mono" font-size="19" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="405.0">No match?  throw new NotFoundError()</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="830" y="385.0">→ the not found page,</tspan><tspan x="830" y="405.0">404 Not Found</tspan></text>
+</svg>
