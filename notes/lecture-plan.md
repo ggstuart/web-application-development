@@ -49,7 +49,7 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 11. **Watching HTTP happen**: Use the network panel and server logs to see every request and response.
 12. **This week's exercises**: A simple web server; Handling static files; Handling missing pages.
 
-**Diagrams:** `http-cycle.svg` (browser and server exchanging one request (method, path, headers) and one response (status, headers, body)); `page-requests.svg` (sequence: one page leads to requests for the stylesheet, icon and /favicon.ico (404)).
+**Diagrams:** `http-cycle.svg` (browser and server exchanging one request (method, path, headers) and one response (status, headers, body)); `page-requests.svg` (sequence: one page leads to requests for the stylesheet and the linked icon, each answered 200).
 
 ## 4. Views, layout and controllers: *Views, layout and controllers*
 
@@ -432,10 +432,10 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 6. **Guards from questions**: requirePermission(predicate, key) makes a may guard from any predicate.
 7. **Lists that never leak**: Lists fetch only public rows, filtered in SQL.
 8. **Sharing, and taking it back**: Make public / make private are POST actions, guarded like any change.
-9. **The permissions pattern**: Load, ask a can predicate, use it in the route and view, filter in SQL, keep data honest. *(diagram: access-decision)*
+9. **The permissions pattern**: Load, ask a can predicate, use it in the route and view, filter in SQL, keep data honest. *(diagram: permissions-pattern-privacy)*
 10. **This week's exercises**: Private profiles; Private shelves.
 
-**Diagrams:** `access-decision.svg` (the complete permissions pattern: load, ask a can predicate, route guard (404/403) and view, filter in SQL, keep data honest).
+**Diagrams:** `permissions-pattern-privacy.svg` (the permissions pattern as met in privacy: load, ask a can predicate, route guard (404) and view, filter in SQL, keep data honest; no admins or 403 yet).
 
 ## 17. Admins: *Admins*
 
@@ -474,7 +474,7 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 ## Diagram list
 
 - `http-cycle.svg`: browser and server exchanging one request (method, path, headers) and one response (status, headers, body)
-- `page-requests.svg`: sequence: one page leads to requests for the stylesheet, icon and /favicon.ico (404)
+- `page-requests.svg`: sequence: one page leads to requests for the stylesheet and the linked icon, each answered 200
 - `layout-view.svg`: three views feeding one layout function that wraps them in the shared document
 - `mvc.svg`: request → controller → model (data) and view (HTML) → response
 - `router-dispatch.svg`: a request path tried against the registered routes; no match throws NotFoundError
@@ -492,6 +492,7 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 - `sessions.svg`: unsafe userId cookie vs random session id → sessions table → user → ctx.user
 - `guard.svg`: requireUser decision: yes → next(ctx); no → fallback redirect to /signin
 - `permissions-pattern-owners.svg`: the four-part pattern as met in owners: load, ask, use in route and view, filter in SQL
+- `permissions-pattern-privacy.svg`: the permissions pattern as met in privacy, without admins or 403
 - `access-decision.svg`: the complete permissions pattern: load, ask a can predicate, route guard (404/403) and view, filter in SQL, keep data honest
 - `file-upload.svg`: upload (multipart form → check → files table) and display (img → avatar route → bytes with content-type, ?v= version)
 - `not-found-or-forbidden.svg`: when to answer 404 Not Found and when 403 Forbidden, with examples
