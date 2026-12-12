@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">Uploading and serving an avatar</title>
+  <desc id="desc">A form with multipart/form-data posts the file. The server checks its type and size and saves the bytes in the files table. An img element points at the avatar route, which reads the bytes back and answers with the right content type. The address includes a version so a new picture isn't served from the cache.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="478" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">Pictures in, pictures out</tspan></text>
+  <text class="b" font-size="20" text-anchor="start" dominant-baseline="middle" fill="#0369a1"><tspan x="30" y="82.0">Upload</tspan></text>
+  <rect class="blue" x="30" y="100" width="250" height="90" rx="10"/>
+  <text class="mono" font-size="15.5" text-anchor="middle" dominant-baseline="middle"><tspan x="155" y="125.6">&lt;form method="post"</tspan><tspan x="155" y="145.0">enctype="multipart/</tspan><tspan x="155" y="164.4">form-data"&gt;</tspan></text>
+  <line class="arrow" x1="285" y1="145" x2="335" y2="145" marker-end="url(#head)"/>
+  <rect class="amber" x="340" y="100" width="260" height="90" rx="10"/>
+  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="470" y="134.4">check type and size</tspan><tspan x="470" y="155.6">(avatarSchema)</tspan></text>
+  <line class="arrow" x1="605" y1="145" x2="655" y2="145" marker-end="url(#head)"/>
+  <rect class="green" x="660" y="100" width="270" height="90" rx="10"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="795" y="133.8">files table</tspan><tspan x="795" y="156.3">name, bytes, type</tspan></text>
+  <line x1="30" y1="230" x2="930" y2="230" stroke="#cbd5e1" stroke-width="2"/>
+  <text class="b" font-size="20" text-anchor="start" dominant-baseline="middle" fill="#0369a1"><tspan x="30" y="262.0">Show</tspan></text>
+  <rect class="blue" x="30" y="280" width="300" height="90" rx="10"/>
+  <text class="mono" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="180" y="315.0">&lt;img src="/users/2/</tspan><tspan x="180" y="335.0">avatar?v=17"&gt;</tspan></text>
+  <line class="arrow" x1="335" y1="325" x2="385" y2="325" marker-end="url(#head)"/>
+  <rect class="amber" x="390" y="280" width="220" height="90" rx="10"/>
+  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="500" y="314.4">GET avatar route</tspan><tspan x="500" y="335.6">reads the bytes</tspan></text>
+  <line class="arrow g" x1="615" y1="325" x2="665" y2="325" marker-end="url(#head-g)"/>
+  <rect class="green" x="670" y="280" width="260" height="90" rx="10"/>
+  <text class="mono" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="800" y="305.0">Response(bytes)</tspan><tspan x="800" y="325.0">content-type:</tspan><tspan x="800" y="345.0">image/webp</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="410.0">?v=17 changes when the picture changes, so the browser can't use an old copy from its cache.</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="440.0">Without enctype the browser sends only the file's name, not the file.</tspan></text>
+</svg>

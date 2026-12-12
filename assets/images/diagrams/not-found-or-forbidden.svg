@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">404 Not Found or 403 Forbidden</title>
+  <desc id="desc">When the answer is no, answer 404 if the question is about what belongs to whom or what you can see, so we don't admit the thing exists. Answer 403 when you can see the thing and the only problem is your status.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="428" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">The answer is no. Which status?</tspan></text>
+  <rect class="red" x="30" y="80" width="430" height="300" rx="10"/>
+  <text class="mono b" font-size="24" text-anchor="middle" dominant-baseline="middle"><tspan x="245" y="112.0">404 Not Found</tspan></text>
+  <text font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="245" y="150.0">about what belongs to whom,</tspan></text>
+  <text font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="245" y="176.0">or what you can see</tspan></text>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="245" y="214.0">don't admit it exists</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="60" y="260.0">• someone else's private shelf</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="60" y="292.0">• changing a shelf you don't own</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="60" y="324.0">• a private profile</tspan></text>
+  <rect class="amber" x="500" y="80" width="430" height="300" rx="10"/>
+  <text class="mono b" font-size="24" text-anchor="middle" dominant-baseline="middle"><tspan x="715" y="112.0">403 Forbidden</tspan></text>
+  <text font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="715" y="150.0">it's there, and you can see it:</tspan></text>
+  <text font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="715" y="176.0">your status isn't enough</tspan></text>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="715" y="214.0">tell them why</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="530" y="260.0">• sharing a shelf with a private profile</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="530" y="292.0">• the users page, if you aren't an admin</tspan></text>
+  <text font-size="17" text-anchor="start" dominant-baseline="middle"><tspan x="530" y="324.0">• an admin removing their own admin</tspan></text>
+  <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="408.0">Guards about you alone (signed in? admin?) come before anything is loaded.</tspan></text>
+</svg>
