@@ -6,7 +6,7 @@ classes: [contain, img-52vh]
 
 Our pattern for permissions, with names for every part.
 
-![The permissions pattern](images/diagrams/access-decision.svg)
+![The permissions pattern](images/diagrams/permissions-pattern-privacy.svg)
 
 The last part is new: rules about our data must hold whatever order things happen in.
 
