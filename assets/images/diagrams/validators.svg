@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Validators check one thing each</title>
+  <desc id="desc">A shelf title passes through required, minLength(3) and maxLength(25). Each validator throws a ValidationError if the value is not acceptable. If any throws, the form is shown again with a 400 and the message.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="418" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">A list of validators, one check each</tspan></text>
+  <rect class="blue" x="30" y="110" width="150" height="80" rx="10"/>
+  <text class="mono" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="105" y="137.5">title</tspan><tspan x="105" y="162.5">"Hi"</tspan></text>
+  <line class="arrow" x1="185" y1="150" x2="220" y2="150" marker-end="url(#head)"/>
+  <rect class="box" x="225" y="110" width="160" height="80" rx="10"/>
+  <text class="mono" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="305" y="150.0">required</tspan></text>
+  <line class="arrow" x1="390" y1="150" x2="420" y2="150" marker-end="url(#head)"/>
+  <rect class="amber" x="425" y="110" width="170" height="80" rx="10"/>
+  <text class="mono" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="510" y="150.0">minLength(3)</tspan></text>
+  <line class="arrow" x1="600" y1="150" x2="630" y2="150" marker-end="url(#head)"/>
+  <rect class="box" x="635" y="110" width="170" height="80" rx="10"/>
+  <text class="mono" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="720" y="150.0">maxLength(25)</tspan></text>
+  <line class="arrow g" x1="810" y1="150" x2="840" y2="150" marker-end="url(#head-g)"/>
+  <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#15803d"><tspan x="890" y="138.8">OK</tspan><tspan x="890" y="161.3">keep it</tspan></text>
+  <line class="arrow r" x1="510" y1="195" x2="510" y2="255" marker-end="url(#head-r)"/>
+  <rect class="red" x="230" y="260" width="560" height="70" rx="10"/>
+  <text class="mono" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="510" y="284.4">throw new ValidationError(</tspan><tspan x="510" y="305.6">"Title must be at least 3 characters.")</tspan></text>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="370.0">Caught by the controller: 400 Bad Request, the form again, the message and the typed title</tspan></text>
+  <text class="muted" font-size="15" text-anchor="middle" dominant-baseline="middle"><tspan x="510" y="92.0">a factory made this one</tspan></text>
+</svg>
