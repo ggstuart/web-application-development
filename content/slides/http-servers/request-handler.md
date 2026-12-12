@@ -13,8 +13,8 @@ A web server in Deno is a function that takes a request and returns a response.
 
 ```js
 export function server(request) {
-    const headers = { "content-type": "text/html" };
-    return new Response("<h1>Hello</h1>", { headers });
+    const headers = new Headers({ "content-type": "text/html" });
+    return new Response("<h1>hello world</h1>", { headers });
 }
 ```
 

@@ -20,7 +20,7 @@ return serveDir(request, {
 });
 ```
 
-[serveDir](https://jsr.io/@std/http/doc/file-server/~/serveDir) from the Deno standard library maps **/assets/…** to files in **public/**.
+[serveDir](https://jsr.io/@std/http/doc/~/serveDir) from the Deno standard library maps **/assets/…** to files in **public/**.
 
 <!--
 Speaker notes:
