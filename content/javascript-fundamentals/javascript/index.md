@@ -11,6 +11,7 @@ slides:
     - /slides/javascript/boolean-type.md
     - /slides/javascript/number-type.md
     - /slides/javascript/string-type.md
+    - /slides/javascript/template-literals.md
     - /slides/javascript/conditionals.md
     - /slides/javascript/switch.md
     - /slides/javascript/basic-loops.md
@@ -19,9 +20,12 @@ slides:
     - /slides/javascript/array-methods.md
     - /slides/javascript/iteration.md
     - /slides/javascript/object-literals.md
+    - /slides/javascript/destructuring.md
     - /slides/javascript/maps.md
     - /slides/javascript/web-apis.md
     - /slides/javascript/deno.md
+    - /slides/javascript/modules.md
+    - /slides/javascript/command-line-input.md
 ---
 
 A look at the core language
