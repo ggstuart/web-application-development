@@ -13,7 +13,7 @@ A form with `method="POST"` sends its fields in the request *body*, not the URL.
 <form method="POST" action="/shelves">
     <label for="title">Title</label>
     <input id="title" name="title">
-    <button>Create shelf</button>
+    <button>create</button>
 </form>
 ```
 

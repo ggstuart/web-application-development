@@ -10,8 +10,9 @@ params:
 A [cookie](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) is a small named value that the browser stores and sends back.
 
 ```plaintext
-response:  set-cookie: flash=Created%20shelf; Path=/; HttpOnly
-request:   cookie: flash=Created%20shelf
+set-cookie: flash=Shelf%20'Sci-fi'%20created; HttpOnly; Path=/
+
+cookie: flash=Shelf%20'Sci-fi'%20created
 ```
 
 > The server sets it with a response header. The browser sends it with every later request to the same site.
