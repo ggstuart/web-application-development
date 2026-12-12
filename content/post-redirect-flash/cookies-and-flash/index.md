@@ -251,7 +251,7 @@ export function shelfController(ctx) {
 
 `createShelf` gave us the new shelf, so the message can include its `title`.
 
-Open [http://localhost:8000/shelves][shelves] with the **network** panel open, with **preserve log** ticked, and create a shelf called **poetry**.
+Open [http://localhost:8000/shelves][shelves] with the **network** panel open, with **Keep log** ticked, and create a shelf called **poetry**.
 Nothing looks different, but click the `POST` request and look at its response headers.
 
 ```plaintext {linenos=false}
