@@ -161,9 +161,9 @@ Now visit [http://localhost:8000/][localhost].
 
 You should see an error page.
 In Chrome it says **This site can't be reached** and **localhost refused to connect**.
-In the **network** panel, the **localhost** row is red.
-Its status is **(failed)** because no response came back.
-Select it and you will see `net::ERR_CONNECTION_REFUSED`.
+In the **network** panel, the **localhost** rows are red.
+One has the status **(failed)** because no response came back, and the other is **(canceled)**.
+Select the **(failed)** row and you will see `net::ERR_CONNECTION_REFUSED`.
 
 {{<figure src="images/connection-refused.webp" alt="Chrome showing This site can't be reached and localhost refused to connect, with the network panel below showing a red localhost row with the status (failed) net::ERR_CONNECTION_REFUSED" caption="With no server running, the browser can't connect and the request fails.">}}
 
