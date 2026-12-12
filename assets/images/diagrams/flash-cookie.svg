@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 570" width="960" height="570" role="img" aria-labelledby="title desc">
+  <title id="title">A flash message in a cookie</title>
+  <desc id="desc">A redirect response sets a flash cookie. The next request sends the cookie back, the page shows the message and the response deletes the cookie, so the message appears only once.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="568" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">A flash message rides in a cookie</tspan></text>
+  <rect class="blue" x="60" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="150" y="85.0">Browser</tspan></text>
+  <rect class="green" x="720" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="810" y="85.0">Server</tspan></text>
+  <line class="life" x1="150" y1="110" x2="150" y2="520"/>
+  <line class="life" x1="810" y1="110" x2="810" y2="520"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="154.0">POST /shelves</tspan></text>
+  <line class="arrow u" x1="152" y1="174" x2="806" y2="174" marker-end="url(#head-u)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="202.8">303 See Other   location: /shelves/7</tspan><tspan x="480" y="225.3">set-cookie: flash=Shelf%20'Sci-fi'%20created; HttpOnly; Path=/</tspan></text>
+  <line class="arrow g" x1="808" y1="246" x2="154" y2="246" marker-end="url(#head-g)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="286.8">GET /shelves/7</tspan><tspan x="480" y="309.3">cookie: flash=Shelf%20'Sci-fi'%20created</tspan></text>
+  <line class="arrow u" x1="152" y1="330" x2="806" y2="330" marker-end="url(#head-u)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="370.8">200 OK  page shows “Shelf 'Sci-fi' created”</tspan><tspan x="480" y="393.3">set-cookie: flash=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT   (deleted)</tspan></text>
+  <line class="arrow g" x1="808" y1="414" x2="154" y2="414" marker-end="url(#head-g)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="466.0">GET /shelves/7   (no cookie, no message)</tspan></text>
+  <line class="arrow u" x1="152" y1="486" x2="806" y2="486" marker-end="url(#head-u)"/>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="540.0">The cookie carries the message across the redirect, once.</tspan></text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="title desc">
+  <title id="title">Post/Redirect/Get</title>
+  <desc id="desc">The browser posts the form. The server creates the shelf and answers 303 See Other with a Location header. The browser then fetches that page with a GET, so a refresh only repeats the GET.</desc>
+  <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
+  <style>
+    text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .mono { font-family: ui-monospace, Consolas, "Courier New", monospace; }
+    .b { font-weight: 700; }
+    .muted { fill: #475569; }
+    .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+    .blue { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+    .red { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+    .green { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .amber { fill: #fef3c7; stroke: #b45309; stroke-width: 2; }
+    .grey { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; }
+    .arrow { stroke: #334155; stroke-width: 2.5; }
+    .arrow.r { stroke: #dc2626; }
+    .arrow.g { stroke: #15803d; }
+    .arrow.u { stroke: #0369a1; }
+    .dash { stroke-dasharray: 8 6; }
+    .life { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="head-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+    <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+    <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
+  </defs>
+  <rect class="card" x="1" y="1" width="958" height="468" rx="18"/>
+  <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">Post / Redirect / Get</tspan></text>
+  <rect class="blue" x="60" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="150" y="85.0">Browser</tspan></text>
+  <rect class="green" x="720" y="60" width="180" height="50" rx="10"/>
+  <text class="b" font-size="22" text-anchor="middle" dominant-baseline="middle"><tspan x="810" y="85.0">Server</tspan></text>
+  <line class="life" x1="150" y1="110" x2="150" y2="420"/>
+  <line class="life" x1="810" y1="110" x2="810" y2="420"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="142.8">POST /shelves</tspan><tspan x="480" y="165.3">title=Science+fiction</tspan></text>
+  <line class="arrow u" x1="152" y1="186" x2="806" y2="186" marker-end="url(#head-u)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="226.8">303 See Other</tspan><tspan x="480" y="249.3">location: /shelves/7</tspan></text>
+  <line class="arrow g" x1="808" y1="270" x2="154" y2="270" marker-end="url(#head-g)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="322.0">GET /shelves/7</tspan></text>
+  <line class="arrow u" x1="152" y1="342" x2="806" y2="342" marker-end="url(#head-u)"/>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="382.0">200 OK  (the new shelf's page)</tspan></text>
+  <line class="arrow g" x1="808" y1="402" x2="154" y2="402" marker-end="url(#head-g)"/>
+  <text class="muted" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="440.0">Refreshing now repeats the GET, not the POST, so no duplicate shelf.</tspan></text>
+</svg>
