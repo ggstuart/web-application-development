@@ -12,8 +12,11 @@ Anyone can type **/books/99999**. The route matches, but there is no such book.
 > The model returns nothing; the controller throws.
 
 ```js
-const book = getBookById(ctx.params.bookId);
-if (!book) throw new NotFoundError(`No book ${ctx.params.bookId}`);
+const { params: { bookId } } = ctx;
+const book = getBookById(Number(bookId));
+if (!book) {
+    throw new NotFoundError(`Book ${bookId} not found`);
+}
 ```
 
 One page for every missing thing: our not found page, with a `404`, answered by `withErrors`.
