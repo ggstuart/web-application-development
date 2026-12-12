@@ -27,7 +27,7 @@ You should already have a Google Chromium-based browser (Chrome or Edge) open an
 
 It looks something like this:
 
-{{<figure src="images/chrome.png" caption="Google Chrome, showing this page under development">}}
+{{<figure src="images/chrome.webp" alt="Google Chrome showing the browser developer tools page. The tab, address bar and toolbar are at the top and the page content fills the rest of the window." caption="Google Chrome, showing this page under development">}}
 
 Almost all the window is taken up by the content of the page.
 The window includes tabs at the top to open multiple pages at once and a thin toolbar with the url and a few buttons like *back*, *forward* and *reload* etc..
@@ -89,7 +89,7 @@ In particular, we will be using the *Elements* panel to inspect the *Document Ob
 > The *Elements* panel shows the *Document Object Model* (or *DOM*) as a nested structure containing all the elements of the page.
 > The *DOM* is a representation of the page that is created when the browser parses and interprets your HTML. 
 
-{{<figure src="images/devtools-blockquote.png" caption="the page has changed since I took this screenshot">}}
+{{<figure src="images/devtools-blockquote.webp" alt="Developer tools docked on the right with a blockquote selected in the Elements panel. On the page, its top and bottom margins are highlighted in orange, and the Styles panel shows margin: 2rem 0." caption="A *blockquote* selected in the *Elements* panel, with its margins highlighted in orange">}}
 
 Try to find the following element within the nested structure.
 
@@ -113,7 +113,7 @@ Notice that the browser *DOM* is editable.
 If you select an element in the *Elements* panel and press *delete*, the element will be removed.
 If you select an element and press *F2* (or double click the element) then you can overwrite the content.
 
-{{<figure src="images/editing-the-dom.png" caption="editing the *DOM*">}}
+{{<figure src="images/editing-the-dom.webp" alt="The Elements panel with a paragraph open for editing as HTML after pressing F2." caption="Editing the *DOM*: pressing *F2* opens the selected element as HTML">}}
 
 Pressing *F2* again will save the changes to the DOM and the page will update.
 
@@ -149,7 +149,7 @@ You will find the image inside a paragraph.
 
 >A useful way to find something in a complex page is to activate the *select* tool with *Ctrl+Shift+C* and then click on the element of interest.
 
-{{<figure src="images/animation.png" caption="The animated element in the DOM">}}
+{{<figure src="images/animation.webp" alt="The animated HTML5 logo selected in the Elements panel. The Styles panel shows its animation rules, including animation-duration: 5s." caption="The animated image selected, with its *animation-duration* rule in the *Styles* panel">}}
 
 Select the *animation-duration* rule and change the value from `5s` to `1s`.
 You should see the animation now takes place much faster, taking only one second to complete in each of the alternating directions.
@@ -165,7 +165,7 @@ Find the console tab and open the console.
 
 > You may see errors as in the figure, these are actually caused by the embedded youtube video above and the associated code.
 
-{{<figure src="images/console.png" caption="The JavaScript console">}}
+{{<figure src="images/console.webp" alt="The Console panel docked on the right, showing warnings and errors from the page and its embedded videos, with an empty prompt below them." caption="The JavaScript console">}}
 
 > You may see a smaller console (the so-called *console drawer*) at the bottom of your devTools panel.
 This can be toggled on and off by pressing *escape*.
@@ -190,7 +190,7 @@ a + 1;
 a;
 ```
 
-{{<figure src="images/simple-experiment.png" caption="A simple experiment">}}
+{{<figure src="images/simple-experiment.webp" alt="The console after typing the four lines. The outputs are 1, 2, 3 and 2." caption="A simple experiment">}}
 
 The code is...
 
