@@ -4,7 +4,7 @@ type: slide
 classes: [gap, burger]
 params:
     layout:
-        cols: 1fr 2fr
+        cols: 1fr 3fr
 ---
 
 Every HTML response needs the same steps: run the view, wrap it in the layout, set the headers, choose a status.
