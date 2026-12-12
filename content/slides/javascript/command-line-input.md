@@ -12,14 +12,14 @@ A terminal programme can take input in two ways.
 > [Deno.args](https://docs.deno.com/api/deno/~/Deno.args) holds the words typed after the script's name.
 
 ```js
-// deno run main.js tolkien
+// deno main.js king
 const query = Deno.args[0];
 ```
 
 > [prompt](https://docs.deno.com/api/web/~/prompt) asks a question and waits for an answer.
 
 ```js
-const query = prompt("Search for:");
+const query = prompt("Search for a book:");
 ```
 
 Either way, the input is a string, or it might be missing altogether.
