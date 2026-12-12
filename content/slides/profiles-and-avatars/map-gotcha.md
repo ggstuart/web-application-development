@@ -23,5 +23,5 @@ Write the arrow function, and say exactly what you mean.
 
 <!--
 Speaker notes:
-A real bug the exercise walks into deliberately.
+A real bug: the exercise explains why shelves.map(shelfCard) no longer works, and the challenge has students put it back to see the index in the footers.
 -->

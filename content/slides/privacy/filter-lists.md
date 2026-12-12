@@ -12,7 +12,6 @@ The home page lists shelves. It must never list a private one.
 ```sql
 SELECT … FROM shelves
 WHERE shelves.isPublic = 1
-ORDER BY shelves.title
 ```
 
 > Filtering in SQL means the private rows are never even fetched.

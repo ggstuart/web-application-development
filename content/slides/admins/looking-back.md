@@ -4,7 +4,7 @@ type: slide
 classes: [tight-quotes]
 ---
 
-We started with one function that returned *Hello*.
+We started with one function that returned *hello world*.
 
 > **HTTP**: requests, responses, methods, status codes and cookies.
 

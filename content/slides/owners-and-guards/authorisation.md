@@ -16,5 +16,5 @@ This is **authorisation**, and it's where many real applications get it wrong.
 
 <!--
 Speaker notes:
-Broken access control is number one in the OWASP Top 10 (2021). Worth saying.
+Broken access control is number one in the OWASP Top 10 (2021, and again in 2025). Worth saying.
 -->

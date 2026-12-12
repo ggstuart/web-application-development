@@ -10,7 +10,7 @@ params:
 *My shelves* should show only your shelves.
 
 ```sql
-SELECT * FROM shelves WHERE ownerId = :ownerId ORDER BY title
+SELECT id, title, ownerId FROM shelves WHERE ownerId=:ownerId
 ```
 
 > Filter in the database, not in a loop afterwards.
@@ -21,5 +21,5 @@ The same goes for the shelves offered on a book's page.
 
 <!--
 Speaker notes:
-Simplified query.
+Simplified from getShelvesByOwnerId, which also counts the books on each shelf.
 -->
