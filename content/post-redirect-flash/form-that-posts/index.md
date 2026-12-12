@@ -300,7 +300,7 @@ export function shelfController(ctx) {
 Go to [http://localhost:8000/shelves][shelves], with the **network** panel open, and create a shelf called **poetry**.
 You land on the new shelf's page at [http://localhost:8000/shelves/4][shelf 4].
 
-> Tick **preserve log** in the network panel, so the list isn't cleared when the browser moves to a new page.
+> Tick **Keep log** in the network panel, so the list isn't cleared when the browser moves to a new page.
 
 The network panel shows two requests.
 The `POST` to `/shelves` got a `303` response, with a `location` header of `/shelves/4`.
