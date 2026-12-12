@@ -4,7 +4,7 @@ type: slide
 classes: [gap, burger]
 params:
     layout:
-        cols: 2fr 1fr
+        cols: 3fr 1fr
 ---
 
 Model functions run SQL through *prepared statements*.
@@ -12,7 +12,7 @@ Model functions run SQL through *prepared statements*.
 ```js
 export function getBooks(limit) {
     return db.prepare(`
-        SELECT id, title, author, year, coverUrl FROM books
+        SELECT id, title, author, year, thumbnailUrl, coverUrl FROM books
         ORDER BY title
         LIMIT :limit
     `).all({ limit });

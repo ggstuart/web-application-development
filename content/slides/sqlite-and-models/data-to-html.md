@@ -10,12 +10,16 @@ params:
 A view turns an array of data into HTML.
 
 ```js
-const cards = books.map(book => `
-    <article>
-        <h2>${book.title}</h2>
-        <p>${book.author}</p>
-    </article>`);
-return `<main>${cards.join("")}</main>`;
+function bookCard(book) {
+    return `
+        <li class="card">
+            <h2>${book.title}</h2>
+            <p>${book.author}</p>
+        </li>
+    `;
+}
+
+return `<ul class="grid">${books.map(bookCard).join("")}</ul>`;
 ```
 
 > [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) makes one card per book, [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join) makes one string.

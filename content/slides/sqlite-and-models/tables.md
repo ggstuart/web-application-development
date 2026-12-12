@@ -28,5 +28,5 @@ Rules like `NOT NULL` are checked by the database, every time.
 
 <!--
 Speaker notes:
-Simplified from the real table. Point out year and coverUrl can be NULL: some data are missing, which comes back at the end of the exercise.
+This is the table from the exercise. Point out year and coverUrl can be NULL: some data are missing, which comes back at the end of the exercise.
 -->
