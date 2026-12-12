@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="title desc">
   <title id="title">Escaping stops user input becoming HTML</title>
-  <desc id="desc">Without escaping, a search containing a script tag becomes part of the page and runs. With escaping, the same characters are turned into entities and appear as harmless text.</desc>
+  <desc id="desc">Without escaping, a search (q) containing a script tag becomes part of the page and runs. With escaping, the same characters are turned into entities and appear as harmless text.</desc>
   <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
   <style>
     text { white-space: pre; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0f172a; }
@@ -30,15 +30,15 @@
   <rect class="card" x="1" y="1" width="958" height="438" rx="18"/>
   <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">The same search, with and without escaping</tspan></text>
   <rect class="blue" x="30" y="80" width="250" height="120" rx="10"/>
-  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="155" y="128.8">?search=</tspan><tspan x="155" y="151.3">&lt;script&gt;…&lt;/script&gt;</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="155" y="128.8">?q=</tspan><tspan x="155" y="151.3">&lt;script&gt;…&lt;/script&gt;</tspan></text>
   <rect class="blue" x="30" y="250" width="250" height="120" rx="10"/>
-  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="155" y="298.8">?search=</tspan><tspan x="155" y="321.3">&lt;script&gt;…&lt;/script&gt;</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="155" y="298.8">?q=</tspan><tspan x="155" y="321.3">&lt;script&gt;…&lt;/script&gt;</tspan></text>
   <line class="arrow r" x1="285" y1="140" x2="355" y2="140" marker-end="url(#head-r)"/>
   <line class="arrow g" x1="285" y1="310" x2="355" y2="310" marker-end="url(#head-g)"/>
   <rect class="red" x="360" y="80" width="260" height="120" rx="10"/>
-  <text class="mono" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="490" y="129.4">`&lt;p&gt;${search}&lt;/p&gt;`</tspan><tspan x="490" y="150.6">pasted in as it is</tspan></text>
+  <text class="mono" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="490" y="129.4">`&lt;p&gt;${q}&lt;/p&gt;`</tspan><tspan x="490" y="150.6">pasted in as it is</tspan></text>
   <rect class="green" x="360" y="250" width="260" height="120" rx="10"/>
-  <text class="mono" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="490" y="299.4">html`&lt;p&gt;${search}&lt;/p&gt;`</tspan><tspan x="490" y="320.6">escaped by default</tspan></text>
+  <text class="mono" font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="490" y="299.4">html`&lt;p&gt;${q}&lt;/p&gt;`</tspan><tspan x="490" y="320.6">escaped by default</tspan></text>
   <line class="arrow r" x1="625" y1="140" x2="695" y2="140" marker-end="url(#head-r)"/>
   <line class="arrow g" x1="625" y1="310" x2="695" y2="310" marker-end="url(#head-g)"/>
   <rect class="red" x="700" y="80" width="230" height="120" rx="10"/>

@@ -37,11 +37,11 @@
   <line class="life" x1="810" y1="110" x2="810" y2="520"/>
   <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="154.0">POST /shelves</tspan></text>
   <line class="arrow u" x1="152" y1="174" x2="806" y2="174" marker-end="url(#head-u)"/>
-  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="202.8">303 See Other   location: /shelves/7</tspan><tspan x="480" y="225.3">set-cookie: flash=Created%20shelf; HttpOnly</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="202.8">303 See Other   location: /shelves/7</tspan><tspan x="480" y="225.3">set-cookie: flash=Shelf%20'Sci-fi'%20created; HttpOnly; Path=/</tspan></text>
   <line class="arrow g" x1="808" y1="246" x2="154" y2="246" marker-end="url(#head-g)"/>
-  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="286.8">GET /shelves/7</tspan><tspan x="480" y="309.3">cookie: flash=Created%20shelf</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="286.8">GET /shelves/7</tspan><tspan x="480" y="309.3">cookie: flash=Shelf%20'Sci-fi'%20created</tspan></text>
   <line class="arrow u" x1="152" y1="330" x2="806" y2="330" marker-end="url(#head-u)"/>
-  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="370.8">200 OK  page shows “Created shelf”</tspan><tspan x="480" y="393.3">set-cookie: flash=; Max-Age=0   (deleted)</tspan></text>
+  <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="370.8">200 OK  page shows “Shelf 'Sci-fi' created”</tspan><tspan x="480" y="393.3">set-cookie: flash=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT   (deleted)</tspan></text>
   <line class="arrow g" x1="808" y1="414" x2="154" y2="414" marker-end="url(#head-g)"/>
   <text class="mono" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="466.0">GET /shelves/7   (no cookie, no message)</tspan></text>
   <line class="arrow u" x1="152" y1="486" x2="806" y2="486" marker-end="url(#head-u)"/>

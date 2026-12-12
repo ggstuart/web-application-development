@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" role="img" aria-labelledby="title desc">
   <title id="title">A many-to-many relationship</title>
   <desc id="desc">Books and shelves are linked through a shelfBooks join table. Each row holds a shelf id and a book id, and the pair together is the primary key.</desc>
   <!-- CTEC2712 lecture diagram. Hand-written SVG: edit the text freely. Palette: slate #0f172a/#334155, blue #0369a1, red #dc2626, green #15803d, amber #b45309. -->
@@ -27,7 +27,7 @@
     <marker id="head-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
     <marker id="head-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/></marker>
   </defs>
-  <rect class="card" x="1" y="1" width="958" height="428" rx="18"/>
+  <rect class="card" x="1" y="1" width="958" height="483" rx="18"/>
   <text class="b" font-size="26" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="36.0">Many books, many shelves: a join table</tspan></text>
   <rect class="blue" x="30" y="90" width="230" height="114" rx="10"/>
   <text class="mono b" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="145" y="114.0">shelves</tspan></text>
@@ -40,21 +40,23 @@
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="371" y="154.0">shelfId  → shelves.id</tspan></text>
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="371" y="188.0">bookId   → books.id</tspan></text>
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="371" y="222.0">key: (shelfId, bookId)</tspan></text>
-  <rect class="blue" x="700" y="90" width="230" height="182" rx="10"/>
+  <rect class="blue" x="700" y="90" width="230" height="250" rx="10"/>
   <text class="mono b" font-size="20" text-anchor="middle" dominant-baseline="middle"><tspan x="815" y="114.0">books</tspan></text>
   <line x1="700" y1="134" x2="930" y2="134" stroke="#334155" stroke-width="1.5"/>
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="154.0">id   (key)</tspan></text>
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="188.0">title</tspan></text>
   <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="222.0">author</tspan></text>
-  <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="256.0">year, cover</tspan></text>
+  <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="256.0">year</tspan></text>
+  <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="290.0">thumbnailUrl</tspan></text>
+  <text class="mono" font-size="18" text-anchor="start" dominant-baseline="middle"><tspan x="716" y="324.0">coverUrl</tspan></text>
   <line class="arrow" x1="345" y1="170" x2="265" y2="135" marker-end="url(#head)"/>
   <line class="arrow" x1="625" y1="205" x2="695" y2="145" marker-end="url(#head)"/>
   <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="305" y="125.0">1</tspan></text>
   <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="335" y="190.0">many</tspan></text>
   <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="665" y="140.0">1</tspan></text>
   <text class="muted" font-size="16" text-anchor="middle" dominant-baseline="middle"><tspan x="640" y="230.0">many</tspan></text>
-  <rect class="box" x="130" y="300" width="700" height="100" rx="10"/>
-  <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="325.0">One row for each book on each shelf</tspan></text>
-  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="355.0">Foreign keys stop a row pointing at a shelf or book that doesn't exist.</tspan></text>
-  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="382.0">ON DELETE CASCADE removes the rows when their shelf or book is deleted.</tspan></text>
+  <rect class="box" x="130" y="360" width="700" height="100" rx="10"/>
+  <text class="b" font-size="18" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="385.0">One row for each book on each shelf</tspan></text>
+  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="415.0">Foreign keys stop a row pointing at a shelf or book that doesn't exist.</tspan></text>
+  <text font-size="17" text-anchor="middle" dominant-baseline="middle"><tspan x="480" y="442.0">ON DELETE CASCADE removes the rows when their shelf or book is deleted.</tspan></text>
 </svg>
