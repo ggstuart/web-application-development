@@ -241,7 +241,7 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 **Learning goals.** By the end of the lecture, students should be able to:
 
 - Explain how a form with only a button can send a POST, with the ids it needs in its address
-- Explain building a feature in steps: a link to the not found page, a stub, then the real thing
+- Explain building a feature in steps: a button that gets the not found page, a stub, then the real thing
 - Explain route middleware, and why a controller can rely on what it loaded
 - Explain how the order of handlers in a route matters
 - Explain what deleting a row does to the rows that point at it
@@ -255,7 +255,7 @@ Prepares for: **Deno setup**, **Working with the books data**, **A book search**
 5. **Loading middleware**: withShelf loads the shelf or throws; the controller just uses ctx.data.shelf.
 6. **Order in the chain**: Handlers run left to right; each can only use what earlier ones loaded.
 7. **Deleting**: DELETE … RETURNING gives back the deleted row; ON DELETE CASCADE cleans up the links.
-8. **Partials and optional arguments**: postButton draws every button form; bookCard gains an optional footer with a default.
+8. **Partials and optional arguments**: postButton draws every button form; bookCard gains an optional footer with a default, so map needs an arrow function to keep the index out of it.
 9. **This week's exercises**: Adding and removing books; Route middleware, then delete a shelf.
 
 **Diagrams:** `route-chain.svg` (withShelf → withBook → controller, with NotFoundError branches).
