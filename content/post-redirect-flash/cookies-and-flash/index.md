@@ -163,7 +163,7 @@ That's what a [cookie][cookies] is for.
 
 1. A response includes a [`Set-Cookie`][set-cookie] header, with a name and a value.
 2. The browser stores the cookie.
-3. From then on, the browser sends it back to the same site in the `Cookie` header of every request.
+3. From then on, the browser sends it back to the same site in the [`Cookie`][cookie header] header of every request.
 
 The `@std/http` package that gives us `serveDir` also has a [cookie module][std cookie], with functions for setting, reading and deleting cookies.
 Create a new file, **server/tools/flash.js**.
@@ -251,7 +251,7 @@ export function shelfController(ctx) {
 
 `createShelf` gave us the new shelf, so the message can include its `title`.
 
-Open [http://localhost:8000/shelves][shelves] with the **network** panel open, with **preserve log** ticked, and create a shelf called **poetry**.
+Open [http://localhost:8000/shelves][shelves] with the **network** panel open, with **Keep log** ticked, and create a shelf called **poetry**.
 Nothing looks different, but click the `POST` request and look at its response headers.
 
 ```plaintext {linenos=false}
@@ -651,3 +651,4 @@ Refresh the shelves page to see it.
 [keyframes]: https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
 [animation]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation
 [reduced motion]: https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+[cookie header]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cookie
