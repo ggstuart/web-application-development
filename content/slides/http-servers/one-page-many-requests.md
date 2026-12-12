@@ -12,5 +12,5 @@ Our server must answer every one of these requests, not just the page.
 
 <!--
 Speaker notes:
-Ask students to predict how many requests a page with one stylesheet and one icon makes. The /favicon.ico request is the browser's own idea. In the exercise they'll log every request and see it.
+Ask students to predict how many requests a page with one stylesheet and one icon makes. Early in the exercises the browser asks for /favicon.ico by itself and gets the home page back; once the page links /assets/icon.svg, it asks for that icon instead. In the exercise they'll log every request and see it.
 -->
