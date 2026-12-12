@@ -10,6 +10,11 @@ Sign in can fail in two ways: no such user, or the wrong password.
 
 > Otherwise an attacker could use our sign in page to find out which usernames exist.
 
-> Comparing hashes uses a timing-safe comparison, so even the time taken gives nothing away.
+> Comparing hashes uses a timing-safe comparison, so its timing can't give the hash away.
 
 Be helpful to users, but don't help attackers.
+
+<!--
+Speaker notes:
+timingSafeEqual only protects the comparison. An unknown username skips the hashing, so it is answered sooner than a wrong password; a real app might hash anyway to hide that.
+-->

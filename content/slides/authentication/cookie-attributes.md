@@ -10,8 +10,8 @@ params:
 The session cookie is worth stealing, so we set it carefully.
 
 ```plaintext
-set-cookie: sessionId=9f2c…e1; Path=/; HttpOnly;
-            SameSite=Lax; Max-Age=86400
+set-cookie: sessionId=9f2c…e1; HttpOnly; Max-Age=86400;
+            SameSite=Lax; Path=/
 ```
 
 > **HttpOnly**: scripts in the page can't read it.

@@ -23,5 +23,5 @@ A controller that trusts its middleware is short, and easy to read.
 
 <!--
 Speaker notes:
-Name the middleware once at the top of main.js; one route per line. Check the exercise for the exact fallback controller names.
+Name the middleware once at the top of main.js; one route per line. The fallbacks are the controllers that draw each form: shelvesController for a new shelf, shelfController for a rename, signupFormController and signinFormController.
 -->
