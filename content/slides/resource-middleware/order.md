@@ -10,7 +10,11 @@ params:
 Handlers run in the order they're listed.
 
 ```js
-app.post("/shelves/:shelfId/delete", withShelf, deleteShelfController);
+app.post(
+    "/shelves/:shelfId/delete",
+    withShelf,
+    deleteShelfController,
+);
 ```
 
 > A handler can only use what earlier handlers put on `ctx`.

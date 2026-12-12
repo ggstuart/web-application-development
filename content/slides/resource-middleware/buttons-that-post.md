@@ -11,7 +11,7 @@ Adding a book to a shelf needs no typing. It's a form with nothing but a button.
 
 ```html
 <form method="POST" action="/shelves/3/books/42/add">
-    <button>Add to classics</button>
+    <button>add to 'classics'</button>
 </form>
 ```
 
