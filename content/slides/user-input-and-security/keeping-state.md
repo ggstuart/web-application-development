@@ -9,7 +9,7 @@ params:
 
 HTTP doesn't remember anything between requests. If the next page link should keep the search, the link has to carry it.
 
-> [URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) builds a query string safely.
+> `URLSearchParams` builds a query string safely.
 
 ```js
 function pageUrl(q, page) {

@@ -12,5 +12,5 @@ This is [cross-site scripting (XSS)](https://developer.mozilla.org/en-US/docs/We
 
 <!--
 Speaker notes:
-Demo live: search for <b>bold</b>, then <h1>, then a script that changes the page. Explain reflected XSS: the attack lives in a link, so the attacker only needs someone to click it. Never use a real cookie-stealing payload in class.
+Demo live: search for <strong>Hobbit</strong>, then <h1>, then a script that changes the page. Explain reflected XSS: the attack lives in a link, so the attacker only needs someone to click it. Never use a real cookie-stealing payload in class.
 -->

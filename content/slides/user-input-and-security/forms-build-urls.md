@@ -10,10 +10,10 @@ params:
 A [form](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form) that uses `GET` just builds a URL.
 
 ```html
-<form action="/books">
-    <label for="q">Search</label>
+<form method="GET" action="/books">
+    <label for="q">Search by title or author</label>
     <input id="q" type="search" name="q">
-    <button>Search</button>
+    <button>search</button>
 </form>
 ```
 

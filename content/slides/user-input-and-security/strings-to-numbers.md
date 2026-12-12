@@ -11,12 +11,12 @@ params:
 
 > A missing page parameter means page 1. Anything else must be a whole number.
 >
-> `Number("banana")` is `NaN`, which is not an integer, so it's turned away too.
+> `Number("banana")` is `NaN`, which is not a whole number, so it's turned away too.
 
 ```js
 const pageParam = url.searchParams.get("page");
 const page = pageParam === null ? 1 : Number(pageParam);
-if (!Number.isInteger(page) || page < 1) {
+if (!Number.isSafeInteger(page) || page < 1) {
     throw new NotFoundError(`Page ${pageParam} not found`);
 }
 ```

@@ -18,7 +18,7 @@ html`<p>You searched for ${q}</p>`
 > Our `html` tag escapes every value, and marks its own result as safe, so templates can be nested and arrays of cards still work.
 
 ```js
-html`<main>${books.map((book) => bookCard(book))}</main>`
+html`<ul class="grid">${books.map(bookCard)}</ul>`
 ```
 
 Safe is the default. Unsafe would take extra effort.
